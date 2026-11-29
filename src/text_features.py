@@ -2,6 +2,7 @@
 
     python src/text_features.py            # k = 10
     python src/text_features.py --k 25
+    python src/text_features.py --min-sim 0.15 --exclude-same-day   # experiment knobs (both hurt val; see knn_score)
     python src/text_features.py --explain CVE-2024-3400 CVE-2023-4966   # show who voted, no rebuild
 
 Reads train/val/test.parquet (made by label.py), writes text_knn.parquet: one row per CVE with
@@ -70,12 +71,21 @@ def fit_vectorizer(train_text: pd.Series) -> TfidfVectorizer:
 
 
 def knn_score(X: sp.csr_matrix, time: np.ndarray, kev: np.ndarray, k: int,
+              min_sim: float = 0.0, exclude_same_day: bool = False,
               chunk: int = 256) -> tuple[np.ndarray, np.ndarray, list[np.ndarray], list[np.ndarray]]:
     """For every CVE: similarity-weighted share of its k nearest EARLIER CVEs that were already in KEV.
 
     X     L2-normalized TF-IDF rows, so X @ X.T is cosine similarity
     time  publication time of each row, sorted ascending
     kev   day each row was added to KEV (NaT = never)
+    min_sim           neighbors less similar than this don't vote
+    exclude_same_day  neighbors must be published on an EARLIER DAY, not just earlier that day, so
+                      same-day batch siblings (one vendor advisory split into many CVEs) can't crowd
+                      out older history
+    Both default OFF: tried on 11-17 and both lowered val PR-AUC (0.104 baseline; min_sim 0.15 -> 0.087,
+    0.3 -> 0.075; exclude_same_day -> 0.098). Weak neighbors still carry signal (CVEs whose yes-voter
+    has similarity < 0.15 are exploited ~2%, 5x the base rate) and dilute lone strong votes, and same-day
+    siblings almost never vote yes, so dropping them mostly lets older, looser matches in.
 
     Returns (score, n_neighbors, neighbor_rows, neighbor_sims).
     n_neighbors is how many neighbors actually voted: fewer than k for the very first CVEs (little
@@ -84,8 +94,8 @@ def knn_score(X: sp.csr_matrix, time: np.ndarray, kev: np.ndarray, k: int,
     """
     assert (time[1:] >= time[:-1]).all(), "rows must be sorted by published"
     # Rows are time-sorted, so "published before row i" is a prefix: rows [0, cutoff[i]).
-    cutoff = np.searchsorted(time, time, side="left")
     day = time.astype("datetime64[D]")
+    cutoff = np.searchsorted(time, day.astype(time.dtype) if exclude_same_day else time, side="left")
 
     score = np.zeros(X.shape[0])
     used = np.zeros(X.shape[0], dtype=int)
@@ -103,7 +113,7 @@ def knn_score(X: sp.csr_matrix, time: np.ndarray, kev: np.ndarray, k: int,
         kth = -np.partition(-sim, kk - 1, axis=1)[:, kk - 1:kk]    # k-th largest similarity in each row
         # Keep the k most similar, plus anything tied with the k-th (identical template descriptions
         # are common), so the score never depends on which tied CVE happens to be picked.
-        w = np.where((sim >= kth) & (sim > 0), sim, 0.0)           # sim <= 0: masked out, or no shared words
+        w = np.where((sim >= kth) & (sim > max(min_sim, 0.0)), sim, 0.0)  # masked out, no shared words, or too weak
         known = kev[None, :width] < day[rows, None]                # already in KEV that day (NaT -> False)
         score[rows] = (w * known).sum(1) / np.maximum(w.sum(1), 1e-9)
         used[rows] = (w > 0).sum(1)
@@ -114,7 +124,7 @@ def knn_score(X: sp.csr_matrix, time: np.ndarray, kev: np.ndarray, k: int,
     return score, used, nbr_rows, nbr_sims
 
 
-def run(k: int = 10) -> pd.DataFrame:
+def run(k: int = 10, min_sim: float = 0.0, exclude_same_day: bool = False) -> pd.DataFrame:
     """Whole text step; pipeline.py calls this. Returns the written table."""
     splits = load_splits()
     vec = fit_vectorizer(normalize(splits["train"].description))      # vocabulary + IDF from TRAIN only
@@ -124,7 +134,8 @@ def run(k: int = 10) -> pd.DataFrame:
     pool = pd.concat([df.assign(split=name) for name, df in splits.items()], ignore_index=True)
     X = vec.transform(normalize(pool.description))
     kev = pd.to_datetime(pool.kev_date).to_numpy().astype("datetime64[D]")
-    score, used, nbr_rows, nbr_sims = knn_score(X, pool.published.to_numpy(), kev, k)
+    score, used, nbr_rows, nbr_sims = knn_score(X, pool.published.to_numpy(), kev, k,
+                                                min_sim=min_sim, exclude_same_day=exclude_same_day)
     day = pool.published.to_numpy().astype("datetime64[D]")
     ids = pool.cve_id.to_numpy()
     pool["knn_score"], pool["n_neighbors"] = score, used
@@ -172,13 +183,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--k", type=int, default=10, help="neighbors per CVE")
+    parser.add_argument("--min-sim", type=float, default=0.0,
+                        help="neighbors less similar than this don't vote (default 0: all vote)")
+    parser.add_argument("--exclude-same-day", action="store_true",
+                        help="neighbors must be published on an earlier day, not just earlier")
     parser.add_argument("--explain", nargs="+", metavar="CVE_ID",
                         help="print these CVEs' neighbors from the saved file instead of rebuilding it")
     args = parser.parse_args()
     if args.explain:
         explain(args.explain)
     else:
-        run(args.k)
+        run(args.k, args.min_sim, args.exclude_same_day)
 
 
 if __name__ == "__main__":

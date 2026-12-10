@@ -1,0 +1,14 @@
+slice,cves,exploited,rate,logreg_caught@5%,hgb_caught@5%,logreg_recall@5%,hgb_recall@5%
+all of 2025,41312,164,0.004,90,89,0.5488,0.5427
+CNA gave a CVSS score,27648,120,0.0043,64,64,0.5333,0.5333
+no CVSS at publication,13664,44,0.0032,26,25,0.5909,0.5682
+CNA in train's top 30,29135,103,0.0035,57,61,0.5534,0.5922
+CNA outside train's top 30,12177,61,0.005,33,28,0.541,0.459
+description says exploited,46,17,0.3696,17,17,1.0,1.0
+description does not say so,41266,147,0.0036,73,72,0.4966,0.4898
+has a KEV look-alike (k-NN > 0),1215,61,0.0502,59,56,0.9672,0.918
+no KEV look-alike (k-NN = 0),40097,103,0.0026,31,33,0.301,0.3204
+published in 2025 Q1,11946,54,0.0045,25,24,0.463,0.4444
+published in 2025 Q2,11695,53,0.0045,35,34,0.6604,0.6415
+published in 2025 Q3,11725,41,0.0035,20,21,0.4878,0.5122
+published in 2025 Q4,5946,16,0.0027,10,10,0.625,0.625

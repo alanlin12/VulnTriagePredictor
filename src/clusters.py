@@ -2,7 +2,7 @@
 
     python src/clusters.py                      # fit, score, compare on val, save clusters.parquet + figures
     python src/clusters.py --sweep              # also sweep k / eps: silhouette, BIC, k-distance plot
-    python src/clusters.py --k 100 --eps 0.1 --min-samples 5
+    python src/clusters.py --k 100 --eps 0.05 --min-samples 5
 
 Space: the train-only TF-IDF from text_features.py -> TruncatedSVD to 100 dims (fit on train) -> rows
 L2-normalized, so every method sees cosine geometry. PCA to 2 dims of that space is used only for pictures.
@@ -243,7 +243,10 @@ def plot_compare(pool: pd.DataFrame, path) -> None:
     for m in METHODS:
         s = df[f"{m}_rate" if m != "knn" else "knn_score"].to_numpy()
         p, r, _ = precision_recall_curve(y, s)
-        a.plot(r, p, label=f"{m} (AP {average_precision_score(y, s):.3f})")
+        # steps, not straight lines: k-NN's ~97% tied zeros would otherwise draw a ramp no threshold reaches.
+        # scikit-learn's added (recall 0, precision 1) end point is replaced by the first real precision.
+        p[-1] = p[-2]
+        a.plot(r, p, drawstyle="steps-post", label=f"{m} (AP {average_precision_score(y, s):.3f})")
         b.plot(100 * budgets, [100 * recall_at(y, s, f) for f in budgets], label=m)
     a.axhline(y.mean(), ls=":", c="grey", label=f"random ({y.mean():.3f})")
     b.plot(100 * budgets, 100 * budgets, ls=":", c="grey", label="random")
@@ -289,7 +292,7 @@ def sweep(Z: np.ndarray, is_train: np.ndarray, path, min_samples: int) -> None:
 
 # ---------------------------------------------------------------- main
 
-def run(k: int = 100, eps: float = 0.1, min_samples: int = 5, alpha: float = 20.0, do_sweep: bool = False) -> pd.DataFrame:
+def run(k: int = 100, eps: float = 0.05, min_samples: int = 5, alpha: float = 20.0, do_sweep: bool = False) -> pd.DataFrame:
     t0 = time.time()
     pool = load_pool()
     is_train = (pool.split == "train").to_numpy()
@@ -342,7 +345,7 @@ def run(k: int = 100, eps: float = 0.1, min_samples: int = 5, alpha: float = 20.
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--k", type=int, default=100, help="clusters for k-means and GMM")
-    parser.add_argument("--eps", type=float, default=0.1, help="DBSCAN neighborhood radius (cosine distance)")
+    parser.add_argument("--eps", type=float, default=0.05, help="DBSCAN neighborhood radius (cosine distance)")
     parser.add_argument("--min-samples", type=int, default=5, help="DBSCAN points needed to be a core point")
     parser.add_argument("--alpha", type=float, default=20.0, help="smoothing: pseudo-members at the overall rate")
     parser.add_argument("--sweep", action="store_true", help="also sweep k and plot silhouette / BIC / k-distance")

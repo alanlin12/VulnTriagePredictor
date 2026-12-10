@@ -1,0 +1,21 @@
+variant,model,n_features,val_pr_auc,val_R@1%,val_R@5%,val_R@10%
+all features (reported model),logreg,98,0.1572,0.3624,0.6242,0.7181
+all features (reported model),hgb,98,0.1691,0.3356,0.6913,0.745
+without text k-NN (5 columns),logreg,93,0.0854,0.1409,0.4698,0.5705
+without text k-NN (5 columns),hgb,93,0.0878,0.1946,0.4966,0.5638
+without says_exploited,logreg,97,0.1241,0.3221,0.6107,0.698
+without says_exploited,hgb,97,0.1375,0.302,0.6711,0.7248
+without CNA one-hot (32),logreg,66,0.1471,0.3423,0.5973,0.6846
+without CNA one-hot (32),hgb,66,0.16,0.3154,0.6711,0.745
+without CWE one-hot (27),logreg,71,0.1703,0.3557,0.6846,0.7584
+without CWE one-hot (27),hgb,71,0.1678,0.3557,0.6913,0.7383
+"without CVSS (score, flag, 8 metrics)",logreg,66,0.1431,0.3289,0.5973,0.7047
+"without CVSS (score, flag, 8 metrics)",hgb,66,0.1384,0.3221,0.5973,0.6376
+without desc_words,logreg,97,0.1596,0.3624,0.6174,0.7517
+without desc_words,hgb,97,0.1797,0.3826,0.6779,0.745
+only text k-NN + says_exploited,logreg,6,0.1383,0.3154,0.5369,0.557
+only text k-NN + says_exploited,hgb,6,0.1379,0.3087,0.5369,0.5503
+cluster rates instead of k-NN,logreg,96,0.0985,0.2081,0.443,0.5973
+cluster rates instead of k-NN,hgb,96,0.1001,0.1745,0.4966,0.6174
+k-NN + cluster rates,logreg,101,0.1597,0.3624,0.6242,0.745
+k-NN + cluster rates,hgb,101,0.1765,0.3356,0.6376,0.7248

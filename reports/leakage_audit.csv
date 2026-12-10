@@ -1,0 +1,974 @@
+cve_id,split,group,y,published,kev_date,edited,wording_added,has_cvss,has_cwe,late_cvss,late_cwe,says_now,says_first,cosine,rewritten
+CVE-2021-40849,train,flagged,0,2021-11-03 11:15:08.310,,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2021-44515,train,flagged,1,2021-12-12 05:15:07.997,2021-12-10,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2021-43083,train,flagged,0,2021-12-19 09:15:06.633,,False,,False,True,False,False,True,True,0.9999999999999999,False
+CVE-2021-45461,train,flagged,0,2021-12-22 19:15:11.807,,False,,False,False,False,False,True,True,0.9999999999999998,False
+CVE-2022-23597,train,flagged,0,2022-02-01 12:15:08.317,,False,,True,False,False,False,True,True,0.9999999999999998,False
+CVE-2022-24682,train,flagged,1,2022-02-09 04:15:07.400,2022-02-25,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2022-25335,train,flagged,0,2022-02-18 18:15:13.483,,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2022-26143,train,flagged,1,2022-03-10 17:47:32.813,2022-03-25,False,,False,False,False,False,True,True,1.0,False
+CVE-2022-22587,train,flagged,1,2022-03-18 18:15:12.480,2022-01-28,False,,False,False,False,False,True,True,1.0000000000000004,False
+CVE-2022-22620,train,flagged,1,2022-03-18 18:15:13.787,2022-02-11,False,,False,False,False,False,True,True,1.0000000000000004,False
+CVE-2022-1212,train,flagged,0,2022-04-05 04:15:08.770,,False,,True,True,False,False,True,True,1.0,False
+CVE-2022-1276,train,flagged,0,2022-04-10 10:15:07.963,,False,,True,True,False,False,True,True,1.0,False
+CVE-2022-1286,train,flagged,0,2022-04-10 11:15:07.690,,False,,True,True,False,False,True,True,1.0,False
+CVE-2022-1427,train,flagged,0,2022-04-23 00:15:08.167,,False,,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2022-22675,train,flagged,1,2022-05-26 18:15:09.153,2022-04-04,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2022-37450,train,flagged,0,2022-08-05 21:15:09.087,,False,,False,False,False,False,True,True,0.9999999999999998,False
+CVE-2022-32893,train,flagged,1,2022-08-24 20:15:09.147,2022-08-18,False,,False,False,False,False,True,True,1.0000000000000004,False
+CVE-2022-32894,train,flagged,1,2022-08-24 20:15:09.193,2022-08-18,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2022-40734,train,flagged,0,2022-09-14 23:15:09.583,,True,2023-11-24 14:15:08.130,False,False,False,False,True,True,0.9372126996026505,False
+CVE-2022-40769,train,flagged,0,2022-09-18 17:15:09.667,,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2022-32917,train,flagged,1,2022-09-20 21:15:11.200,2022-09-14,False,,False,False,False,False,True,True,1.0,False
+CVE-2017-20149,train,flagged,0,2022-10-15 02:15:08.497,,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2016-20016,train,flagged,0,2022-10-19 05:15:08.750,,False,,False,False,False,False,True,True,0.9999999999999993,False
+CVE-2016-20017,train,flagged,0,2022-10-19 05:15:08.817,2024-01-08,False,,False,False,False,False,True,True,0.9999999999999997,False
+CVE-2022-42827,train,flagged,1,2022-11-01 20:15:24.333,2022-10-25,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2022-44748,train,flagged,0,2022-11-24 07:15:09.973,,True,2023-11-07 03:54:26.563,True,True,False,False,True,True,1.0000000000000009,False
+CVE-2022-45045,train,flagged,0,2022-12-01 05:15:12.043,,False,,False,False,False,False,True,True,1.0,False
+CVE-2022-42856,train,flagged,1,2022-12-15 19:15:25.123,2022-12-14,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2022-34478,train,flagged,0,2022-12-22 20:15:32.903,,False,,False,False,False,False,True,True,1.0000000000000007,False
+CVE-2023-24059,train,flagged,0,2023-01-22 07:15:10.880,,False,,False,False,False,False,True,True,1.0,False
+CVE-2022-3094,train,flagged,0,2023-01-26 21:15:50.653,,True,2023-11-07 03:50:46.837,True,False,False,False,True,True,0.9999999999999999,False
+CVE-2023-23529,train,flagged,1,2023-02-27 20:15:14.710,2023-02-14,True,2023-07-27 04:15:15.447,False,False,False,False,True,True,0.9631201083525196,False
+CVE-2023-28725,train,flagged,0,2023-03-22 00:15:12.907,,False,,False,False,False,False,True,True,1.0,False
+CVE-2023-27637,train,flagged,0,2023-03-22 13:15:10.150,,False,,False,False,False,False,True,True,0.9999999999999998,False
+CVE-2023-27638,train,flagged,0,2023-03-22 13:15:10.213,,False,,False,False,False,False,True,True,1.0,False
+CVE-2023-28445,train,flagged,0,2023-03-24 00:15:15.653,,False,,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2023-29059,train,flagged,0,2023-03-30 17:15:06.830,,True,2023-04-03 16:15:07.627,False,False,False,False,True,True,0.9753645857687945,False
+CVE-2023-29218,train,flagged,0,2023-04-03 21:15:07.237,,True,2023-06-02 15:15:09.153,False,False,False,False,True,True,0.7944061066009894,True
+CVE-2023-29389,train,flagged,0,2023-04-05 16:15:08.100,,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-28205,train,flagged,1,2023-04-10 19:15:07.237,2023-04-10,True,2023-05-08 20:15:19.847,False,False,False,False,True,True,0.9617293280833755,False
+CVE-2023-28206,train,flagged,1,2023-04-10 19:15:07.273,2023-04-10,True,2023-05-08 20:15:19.950,False,False,False,False,True,True,0.981305972317642,False
+CVE-2023-31290,train,flagged,0,2023-04-27 05:15:08.807,,False,,False,False,False,False,True,True,1.0000000000000007,False
+CVE-2023-30853,train,flagged,0,2023-04-28 16:15:10.127,,False,,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2023-33297,train,flagged,0,2023-05-22 05:15:09.460,,True,2023-10-12 16:15:12.047,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2023-27639,train,flagged,0,2023-06-01 21:15:09.260,,False,,False,False,False,False,True,True,1.0,False
+CVE-2023-27640,train,flagged,0,2023-06-01 21:15:09.313,,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-34362,train,flagged,1,2023-06-02 14:15:09.487,2023-06-02,True,2023-06-05 05:15:10.010,False,False,False,False,True,True,0.945232364273238,False
+CVE-2023-35042,train,flagged,0,2023-06-12 15:15:09.820,,True,2023-06-23 06:15:11.490,False,False,False,False,True,True,0.8719841608559807,False
+CVE-2023-28204,train,flagged,1,2023-06-23 18:15:11.333,2023-05-22,True,2023-07-27 04:15:22.953,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-32373,train,flagged,1,2023-06-23 18:15:12.007,2023-05-22,True,2023-07-27 04:15:25.457,False,False,False,False,True,True,1.0,False
+CVE-2023-32409,train,flagged,1,2023-06-23 18:15:13.183,2023-05-22,True,2023-07-27 04:15:33.477,False,False,False,False,True,True,0.9841966005180336,False
+CVE-2023-32434,train,flagged,1,2023-06-23 18:15:13.720,2023-06-23,True,2023-07-27 01:15:30.420,False,False,False,False,True,True,0.9999999999999998,False
+CVE-2023-32435,train,flagged,1,2023-06-23 18:15:13.767,2023-06-23,True,2023-07-26 23:15:10.097,False,False,False,False,True,True,0.9667682148696631,False
+CVE-2023-32439,train,flagged,1,2023-06-23 18:15:13.813,2023-06-23,True,2023-07-27 01:15:31.353,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-35163,train,flagged,0,2023-06-23 21:15:09.473,,False,,True,True,False,False,True,True,0.9999999999999994,False
+CVE-2023-3460,train,flagged,0,2023-07-04 08:15:10.573,,False,,False,False,False,False,True,True,0.9999999999999998,False
+CVE-2023-38198,train,flagged,0,2023-07-13 03:15:09.977,,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-37450,train,flagged,1,2023-07-27 00:15:15.497,2023-07-13,True,2023-07-27 04:15:42.100,False,False,False,False,True,True,0.9565655554915485,False
+CVE-2023-38606,train,flagged,1,2023-07-27 00:15:16.173,2023-07-26,True,2023-07-27 04:15:48.347,False,False,False,False,True,True,0.9858196026154005,False
+CVE-2023-39910,train,flagged,0,2023-08-09 03:15:44.867,,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-40711,train,flagged,0,2023-08-20 01:15:08.920,,False,,False,False,False,False,True,True,0.9999999999999999,False
+CVE-2023-38831,train,flagged,1,2023-08-23 17:15:43.863,2023-08-24,True,2023-10-19 00:15:16.300,False,False,False,False,True,True,0.9261523719472314,False
+CVE-2023-41061,train,flagged,1,2023-09-07 18:15:07.617,2023-09-11,False,,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-41064,train,flagged,1,2023-09-07 18:15:07.727,2023-09-11,True,2023-09-12 00:15:09.303,False,False,False,False,True,True,0.8815892721609161,False
+CVE-2023-41990,train,flagged,1,2023-09-12 00:15:09.463,2024-01-08,True,2023-09-21 19:15:11.153,False,False,False,False,True,True,0.9816018194393223,False
+CVE-2023-41991,train,flagged,1,2023-09-21 19:15:11.283,2023-09-25,True,2023-09-27 15:19:32.137,False,False,False,False,True,True,0.8794119213116403,False
+CVE-2023-41992,train,flagged,1,2023-09-21 19:15:11.520,2023-09-25,True,2023-09-27 15:19:32.223,False,False,False,False,True,True,0.8791618389679668,False
+CVE-2023-41993,train,flagged,1,2023-09-21 19:15:11.660,2023-09-25,True,2023-09-22 06:15:09.637,False,False,False,False,True,True,0.7525165128866332,True
+CVE-2023-42824,train,flagged,1,2023-10-04 19:15:10.490,2023-10-05,True,2023-10-10 22:15:11.500,False,False,False,False,True,True,1.0000000000000004,False
+CVE-2023-30801,train,flagged,0,2023-10-10 14:15:10.493,,True,2025-02-13 17:16:25.743,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2023-44487,train,flagged,1,2023-10-10 14:15:10.883,2023-10-10,False,,False,False,False,False,True,True,1.0,False
+CVE-2023-31418,train,flagged,0,2023-10-26 18:15:08.587,,False,,True,True,False,False,True,True,1.0,False
+CVE-2023-47246,train,flagged,1,2023-11-10 06:15:30.510,2023-11-13,False,2023-11-10 06:15:30.510,False,False,False,False,True,True,1.0,False
+CVE-2023-42813,train,flagged,0,2023-11-13 21:15:07.473,,False,2023-11-13 21:15:07.473,True,True,False,False,True,True,1.000000000000001,False
+CVE-2023-42814,train,flagged,0,2023-11-13 21:15:07.730,,False,2023-11-13 21:15:07.730,True,True,False,False,True,True,1.000000000000001,False
+CVE-2023-42815,train,flagged,0,2023-11-13 21:15:07.940,,False,2023-11-13 21:15:07.940,True,True,False,False,True,True,1.0000000000000013,False
+CVE-2023-42816,train,flagged,0,2023-11-13 21:15:08.127,,False,2023-11-13 21:15:08.127,True,True,False,False,True,True,1.0000000000000013,False
+CVE-2023-47630,train,flagged,0,2023-11-14 21:15:13.037,,False,2023-11-14 21:15:13.037,True,True,False,False,True,True,1.0000000000000004,False
+CVE-2023-42916,train,flagged,1,2023-11-30 23:15:07.223,2023-12-04,False,2023-11-30 23:15:07.223,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2023-42917,train,flagged,1,2023-11-30 23:15:07.280,2023-12-04,False,2023-11-30 23:15:07.280,False,False,False,False,True,True,1.0,False
+CVE-2023-50428,train,flagged,0,2023-12-09 19:15:07.977,,True,2023-12-09 19:15:07.977,False,False,False,False,True,True,0.8815081517849174,False
+CVE-2022-48618,val,flagged,1,2024-01-09 18:15:45.120,2024-01-31,False,2024-01-09 18:15:45.120,False,False,False,False,True,True,1.0,False
+CVE-2024-23660,val,flagged,0,2024-02-08 20:15:52.887,,False,2024-02-08 20:15:52.887,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2024-23225,val,flagged,1,2024-03-05 20:16:01.370,2024-03-06,True,2024-03-05 20:16:01.370,False,False,False,False,True,True,0.8612982788403485,False
+CVE-2024-23296,val,flagged,1,2024-03-05 20:16:01.553,2024-03-06,True,2024-03-05 20:16:01.553,False,False,False,False,True,True,0.8422067510389981,False
+CVE-2023-6825,val,flagged,0,2024-03-13 16:15:08.850,,False,2024-03-13 16:15:08.850,True,True,False,True,True,True,0.9999999999999999,False
+CVE-2024-31464,val,flagged,0,2024-04-10 19:15:49.413,,False,2024-04-10 19:15:49.413,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2024-32463,val,flagged,0,2024-04-17 16:15:09.243,,False,2024-04-17 16:15:09.243,True,True,False,False,True,True,0.9999999999999998,False
+CVE-2024-32970,val,flagged,0,2024-04-30 23:15:06.483,,False,2024-04-30 23:15:06.483,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2024-39891,val,flagged,1,2024-07-02 18:15:03.447,2024-07-23,True,2024-07-03 22:15:02.923,True,False,False,False,True,False,0.718961099271223,True
+CVE-2024-38353,val,flagged,0,2024-07-10 20:15:04.053,,False,2024-07-10 20:15:04.053,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2024-41110,val,flagged,0,2024-07-24 17:15:11.053,,True,2024-07-24 17:15:11.053,True,True,False,False,True,True,1.0000000000000004,False
+CVE-2024-43791,val,flagged,0,2024-08-23 15:15:16.830,,False,2024-08-23 15:15:16.830,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2024-45389,val,flagged,0,2024-09-03 20:15:08.217,,False,2024-09-03 20:15:08.217,True,True,False,False,True,True,0.9999999999999999,False
+CVE-2024-45506,val,flagged,0,2024-09-04 15:15:14.080,,True,2024-10-14 03:15:10.123,False,False,False,False,True,False,0.5587433974833588,True
+CVE-2024-9680,val,flagged,1,2024-10-09 13:15:12.090,2024-10-15,True,2024-10-09 13:15:12.090,False,False,False,False,True,True,0.8671649943004878,False
+CVE-2021-4444,val,flagged,0,2024-10-16 07:15:09.960,,False,2024-10-16 07:15:09.960,True,True,False,False,True,True,0.9999999999999993,False
+CVE-2024-51378,val,flagged,1,2024-10-29 23:15:04.083,2024-12-04,True,2024-10-29 23:15:04.083,True,False,False,False,True,True,0.9733439056183144,False
+CVE-2024-51567,val,flagged,1,2024-10-29 23:15:04.307,2024-11-07,False,2024-10-29 23:15:04.307,True,False,False,False,True,True,1.0000000000000002,False
+CVE-2024-4741,val,flagged,0,2024-11-13 11:15:04.480,,False,2024-11-13 11:15:04.480,False,True,False,False,True,True,1.0,False
+CVE-2024-44308,val,flagged,1,2024-11-20 00:15:17.080,2024-11-21,True,2024-11-20 00:15:17.080,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2024-44309,val,flagged,1,2024-11-20 00:15:17.137,2024-11-21,True,2024-11-20 00:15:17.137,False,False,False,False,True,True,1.0000000000000002,False
+CVE-2024-12847,test,flagged,0,2025-01-10 20:15:30.150,,True,2025-01-10 20:15:30.150,True,True,False,False,True,True,0.8831838990767424,False
+CVE-2025-24085,test,flagged,1,2025-01-27 22:15:14.990,2025-01-29,True,2025-01-27 22:15:14.990,False,False,False,False,True,True,0.9238658619113176,False
+CVE-2025-24200,test,flagged,1,2025-02-10 19:15:40.107,2025-02-12,True,2025-02-10 19:15:40.107,False,False,False,False,True,True,0.9650879972604582,False
+CVE-2025-27363,test,flagged,1,2025-03-11 14:15:25.427,2025-05-06,True,2025-03-11 14:15:25.427,True,False,False,False,True,True,0.9622133279471771,False
+CVE-2025-24201,test,flagged,1,2025-03-11 18:15:30.190,2025-03-13,True,2025-03-11 18:15:30.190,False,False,False,False,True,True,0.9389677954622617,False
+CVE-2025-30259,test,flagged,0,2025-03-20 00:15:13.780,,False,2025-03-20 00:15:13.780,True,False,False,False,True,True,1.0000000000000004,False
+CVE-2025-30349,test,flagged,0,2025-03-21 17:15:40.853,,False,2025-03-21 17:15:40.853,True,True,False,False,True,True,0.9999999999999997,False
+CVE-2025-30355,test,flagged,0,2025-03-27 01:15:12.500,,False,2025-03-27 01:15:12.500,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2025-2857,test,flagged,0,2025-03-27 14:15:55.720,,True,2025-03-27 14:15:55.720,False,False,False,False,True,True,0.7991104712118136,True
+CVE-2025-30406,test,flagged,1,2025-04-03 20:15:24.987,2025-04-08,True,2025-04-04 02:15:18.300,True,True,False,False,True,False,0.9306061607220889,False
+CVE-2025-31161,test,flagged,1,2025-04-03 20:15:25.373,2025-04-07,False,2025-04-03 20:15:25.373,True,True,False,False,True,True,1.0,False
+CVE-2024-58136,test,flagged,1,2025-04-10 03:15:17.767,2025-05-02,False,2025-04-10 03:15:17.767,True,True,False,False,True,True,0.9999999999999998,False
+CVE-2025-31200,test,flagged,1,2025-04-16 19:15:54.540,2025-04-17,True,2025-04-16 19:15:54.540,False,False,False,False,True,True,0.877640331561993,False
+CVE-2025-31201,test,flagged,1,2025-04-16 19:15:54.673,2025-04-17,True,2025-04-16 19:15:54.673,False,False,False,False,True,True,0.9517941057869694,False
+CVE-2023-46669,test,flagged,0,2025-05-01 13:15:49.000,,False,2025-05-01 13:15:49.000,True,True,False,False,True,True,0.9999999999999999,False
+CVE-2024-51991,test,flagged,0,2025-05-05 17:18:44.853,,False,2025-05-05 17:18:44.853,False,True,False,False,True,True,1.0000000000000004,False
+CVE-2025-47729,test,flagged,1,2025-05-08 14:15:26.883,2025-05-12,False,2025-05-08 14:15:26.883,True,True,False,False,True,True,1.0000000000000002,False
+CVE-2024-46506,test,flagged,0,2025-05-13 16:15:23.527,,False,2025-05-13 16:15:23.527,True,True,False,False,True,True,1.0,False
+CVE-2024-48766,test,flagged,0,2025-05-13 16:15:23.717,,False,2025-05-13 16:15:23.717,True,True,False,False,True,True,0.9999999999999999,False
+CVE-2025-48827,test,flagged,0,2025-05-27 04:15:41.230,,True,2025-05-27 13:15:20.820,True,True,False,False,True,False,0.9118900212505849,False
+CVE-2025-48828,test,flagged,0,2025-05-27 04:15:45.033,,True,2025-05-27 13:15:21.533,True,True,False,False,True,False,0.9200444853667583,False
+CVE-2025-48927,test,flagged,1,2025-05-28 17:15:24.837,2025-07-01,False,2025-05-28 17:15:24.837,True,True,False,False,True,True,1.0,False
+CVE-2025-48928,test,flagged,1,2025-05-28 17:15:25.020,2025-07-01,False,2025-05-28 17:15:25.020,True,True,False,False,True,True,1.0,False
+CVE-2025-43200,test,flagged,1,2025-06-16 22:16:41.120,2025-06-16,True,2025-06-16 22:16:41.120,False,False,False,False,True,True,0.9783848809402143,False
+CVE-2025-34037,test,flagged,0,2025-06-24 01:15:25.037,,True,2025-06-24 01:15:25.037,False,True,False,False,True,True,0.9157952189076699,False
+CVE-2025-52572,test,flagged,0,2025-06-24 21:15:25.463,,False,2025-06-24 21:15:25.463,True,True,False,False,True,True,1.0,False
+CVE-2025-49831,test,flagged,0,2025-07-15 21:15:31.783,,False,2025-07-15 21:15:31.783,False,True,False,False,True,True,0.9999999999999999,False
+CVE-2025-34129,test,flagged,0,2025-07-16 22:15:24.547,,True,2025-07-16 22:15:24.547,False,True,False,False,True,True,0.9999999999999997,False
+CVE-2025-34130,test,flagged,0,2025-07-16 22:15:24.693,,False,2025-07-16 22:15:24.693,False,True,False,False,True,True,1.0,False
+CVE-2025-54309,test,flagged,1,2025-07-18 19:15:25.353,2025-07-22,False,2025-07-18 19:15:25.353,True,True,False,False,True,True,0.9999999999999996,False
+CVE-2014-125123,test,flagged,0,2025-07-31 15:15:34.770,,False,2025-07-31 15:15:34.770,False,True,False,False,True,True,0.9999999999999999,False
+CVE-2023-44976,test,flagged,0,2025-08-01 14:15:34.350,,False,2025-08-01 14:15:34.350,True,True,False,False,True,True,1.0,False
+CVE-2025-8088,test,flagged,1,2025-08-08 12:15:29.343,2025-08-12,False,2025-08-08 12:15:29.343,False,True,False,False,True,True,1.0,False
+CVE-2025-43300,test,flagged,1,2025-08-21 01:15:36.243,2025-08-21,True,2025-08-21 01:15:36.243,False,False,False,False,True,True,0.9698682297307917,False
+CVE-2025-55177,test,flagged,1,2025-08-29 16:15:36.723,2025-09-02,False,2025-08-29 16:15:36.723,True,False,True,False,True,True,0.9999999999999999,False
+CVE-2022-4980,test,flagged,0,2025-09-19 19:15:37.983,,False,2025-09-19 19:15:37.983,False,True,False,False,True,True,1.0000000000000002,False
+CVE-2011-10033,test,flagged,0,2025-10-15 02:15:31.020,,False,2025-10-15 02:15:31.020,False,True,False,False,True,True,1.0000000000000002,False
+CVE-2023-7305,test,flagged,0,2025-10-15 02:15:32.010,,True,2025-11-07 18:15:34.493,False,True,False,False,True,False,0.9583519140762649,False
+CVE-2024-13991,test,flagged,0,2025-10-15 02:15:32.337,,True,2025-11-03 16:15:32.180,False,True,False,False,True,False,0.9233938022911696,False
+CVE-2018-25118,test,flagged,0,2025-10-20 22:15:35.667,,True,2025-10-20 22:15:35.667,False,True,False,False,True,True,0.8864269580575056,False
+CVE-2023-53691,test,flagged,0,2025-10-22 04:15:51.837,,False,2025-10-22 04:15:51.837,True,True,False,False,True,True,0.9999999999999999,False
+CVE-2024-58274,test,flagged,0,2025-10-22 04:15:55.680,,False,2025-10-22 04:15:55.680,True,True,False,False,True,True,0.9999999999999997,False
+CVE-2016-15048,test,flagged,0,2025-10-22 15:15:30.923,,False,2025-10-22 15:15:30.923,False,True,False,False,True,True,1.0000000000000002,False
+CVE-2025-43027,test,flagged,0,2025-10-30 15:15:37.440,,False,2025-10-30 15:15:37.440,True,True,False,False,True,True,1.0,False
+CVE-2021-4461,test,flagged,0,2025-10-30 22:15:41.633,,False,2025-10-30 22:15:41.633,False,True,False,False,True,True,1.0,False
+CVE-2023-7325,test,flagged,0,2025-10-30 22:15:44.473,,False,2025-10-30 22:15:44.473,False,True,False,False,True,True,1.0,False
+CVE-2021-42237,train,exploited,1,2021-11-05 10:15:08.240,2022-03-25,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2021-41379,train,exploited,1,2021-11-10 01:19:32.127,2022-03-03,False,,True,False,True,False,False,False,1.0,False
+CVE-2021-42278,train,exploited,1,2021-11-10 01:19:44.300,2022-04-11,True,,True,False,True,False,False,False,0.6863482654732334,True
+CVE-2021-42287,train,exploited,1,2021-11-10 01:19:46.137,2022-04-11,True,,True,False,True,False,False,False,0.6863482654732334,True
+CVE-2021-42292,train,exploited,1,2021-11-10 01:19:47.007,2021-11-17,False,,True,False,True,False,False,False,1.0000000000000002,False
+CVE-2021-42321,train,exploited,1,2021-11-10 01:19:50.047,2021-11-17,False,,True,False,True,False,False,False,1.0,False
+CVE-2021-38000,train,exploited,1,2021-11-23 22:15:07.807,2021-11-03,False,,False,False,False,False,False,False,1.0,False
+CVE-2021-38003,train,exploited,1,2021-11-23 22:15:07.937,2021-11-03,False,,False,False,False,False,False,False,1.0,False
+CVE-2021-44077,train,exploited,1,2021-11-29 04:15:06.737,2021-12-01,True,,False,False,False,False,False,False,0.878623252418274,False
+CVE-2021-20038,train,exploited,1,2021-12-08 10:15:07.750,2022-01-28,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2021-27860,train,exploited,1,2021-12-08 17:15:10.800,2022-01-10,True,,True,False,False,False,False,False,0.9777549926079436,False
+CVE-2021-44228,train,exploited,1,2021-12-10 10:15:09.143,2021-12-10,True,,False,True,False,False,False,False,0.6992056793500183,True
+CVE-2021-43890,train,exploited,1,2021-12-15 15:15:11.207,2021-12-15,True,,True,False,True,False,False,False,0.20879921875649016,True
+CVE-2021-0920,train,exploited,1,2021-12-15 19:15:11.017,2022-05-23,False,,False,False,False,False,False,False,1.0,False
+CVE-2021-1048,train,exploited,1,2021-12-15 19:15:14.917,2022-05-23,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2021-44168,train,exploited,1,2022-01-04 13:15:07.957,2021-12-10,False,,True,False,False,False,False,False,0.9999999999999998,False
+CVE-2021-35247,train,exploited,1,2022-01-10 14:10:17.667,2022-01-21,True,,True,True,False,False,False,False,0.377396494159867,True
+CVE-2022-21882,train,exploited,1,2022-01-11 21:15:11.507,2022-02-04,True,,True,False,False,False,False,False,0.6431664503827824,True
+CVE-2022-21919,train,exploited,1,2022-01-11 21:15:13.463,2022-04-25,True,,True,False,False,False,False,False,0.7593753355317102,True
+CVE-2022-23131,train,exploited,1,2022-01-13 16:15:08.053,2022-02-22,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-23134,train,exploited,1,2022-01-13 16:15:08.227,2022-02-22,False,,True,True,False,False,False,False,1.0,False
+CVE-2021-35587,train,exploited,1,2022-01-19 12:15:09.727,2022-11-28,False,,True,False,False,False,False,False,1.0000000000000004,False
+CVE-2021-22600,train,exploited,1,2022-01-26 14:15:08.123,2022-04-11,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2021-4034,train,exploited,1,2022-01-28 20:15:12.193,2022-06-27,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-21971,train,exploited,1,2022-02-09 17:15:08.640,2022-08-18,True,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-21999,train,exploited,1,2022-02-09 17:15:09.563,2022-03-25,True,,True,False,False,False,False,False,0.6410426968765217,True
+CVE-2022-22718,train,exploited,1,2022-02-09 17:15:10.280,2022-04-19,True,,True,False,False,False,False,False,0.6410426968765217,True
+CVE-2022-22536,train,exploited,1,2022-02-09 23:15:18.620,2022-08-18,True,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-20699,train,exploited,1,2022-02-10 18:15:08.980,2022-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-20700,train,exploited,1,2022-02-10 18:15:09.033,2022-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-20701,train,exploited,1,2022-02-10 18:15:09.087,2022-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-20703,train,exploited,1,2022-02-10 18:15:09.197,2022-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-20708,train,exploited,1,2022-02-10 18:15:09.467,2022-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-24112,train,exploited,1,2022-02-11 13:15:08.073,2022-08-25,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2021-4102,train,exploited,1,2022-02-11 23:15:08.273,2021-12-15,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-24086,train,exploited,1,2022-02-16 17:15:13.307,2022-02-15,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2021-45382,train,exploited,1,2022-02-17 21:15:07.737,2022-04-04,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-0543,train,exploited,1,2022-02-18 20:15:17.583,2022-03-28,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-23176,train,exploited,1,2022-02-24 15:15:28.447,2022-04-11,True,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-22947,train,exploited,1,2022-03-03 22:15:08.673,2022-05-16,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-26318,train,exploited,1,2022-03-04 18:15:08.367,2022-03-25,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-0847,train,exploited,1,2022-03-10 17:44:57.283,2022-04-25,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2021-39793,train,exploited,1,2022-03-16 15:15:12.430,2022-04-11,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-26500,train,exploited,1,2022-03-17 21:15:08.193,2022-12-13,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-26501,train,exploited,1,2022-03-17 21:15:08.233,2022-12-13,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-1040,train,exploited,1,2022-03-25 12:15:07.750,2022-03-31,False,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-26258,train,exploited,1,2022-03-28 00:15:07.813,2022-09-08,True,,False,False,False,False,False,False,0.6689945423375468,True
+CVE-2022-26871,train,exploited,1,2022-03-29 21:15:07.760,2022-03-31,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-22963,train,exploited,1,2022-04-01 23:15:13.663,2022-08-25,False,,False,True,False,False,False,False,1.0,False
+CVE-2022-22965,train,exploited,1,2022-04-01 23:15:13.870,2022-04-04,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-0609,train,exploited,1,2022-04-05 00:15:17.680,2022-02-15,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-22954,train,exploited,1,2022-04-11 20:15:19.890,2022-04-14,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-22960,train,exploited,1,2022-04-13 18:15:13.510,2022-04-15,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-24521,train,exploited,1,2022-04-15 19:15:11.107,2022-04-13,True,,True,False,False,False,False,False,0.7832815020384783,True
+CVE-2022-26904,train,exploited,1,2022-04-15 19:15:15.027,2022-04-25,True,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-28810,train,exploited,1,2022-04-18 13:15:08.233,2023-03-07,True,,False,False,False,False,False,False,0.2937564762662127,True
+CVE-2022-29464,train,exploited,1,2022-04-18 22:15:09.027,2022-04-25,True,,True,False,False,False,False,False,0.8474039513841204,False
+CVE-2022-27924,train,exploited,1,2022-04-21 00:15:08.360,2022-08-04,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2022-27925,train,exploited,1,2022-04-21 00:15:08.407,2022-08-11,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-27926,train,exploited,1,2022-04-21 00:15:08.450,2023-04-03,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-29499,train,exploited,1,2022-04-26 02:15:37.107,2022-06-27,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-24706,train,exploited,1,2022-04-26 10:15:35.083,2022-08-25,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-1388,train,exploited,1,2022-05-05 17:15:10.570,2022-05-10,False,,True,True,False,False,False,False,1.0,False
+CVE-2022-30333,train,exploited,1,2022-05-09 08:15:06.937,2022-08-09,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-26923,train,exploited,1,2022-05-10 21:15:10.133,2022-08-18,True,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-26925,train,exploited,1,2022-05-10 21:15:10.187,2022-07-01,True,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-30525,train,exploited,1,2022-05-12 14:15:07.053,2022-05-16,False,,True,True,False,False,False,False,1.0,False
+CVE-2022-20821,train,exploited,1,2022-05-26 14:15:08.123,2022-05-23,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-22674,train,exploited,1,2022-05-26 18:15:09.107,2022-04-04,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-30190,train,exploited,1,2022-06-01 20:15:07.983,2022-06-14,True,,True,False,False,False,False,False,0.09652673284902984,True
+CVE-2022-26134,train,exploited,1,2022-06-03 22:15:07.717,2022-06-02,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-22047,train,exploited,1,2022-07-12 23:15:10.343,2022-07-12,True,,True,False,False,False,False,False,0.3607536661754947,True
+CVE-2022-26352,train,exploited,1,2022-07-17 22:15:08.787,2022-08-25,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-33891,train,exploited,1,2022-07-18 07:15:07.600,2023-03-07,False,,False,True,False,False,False,False,1.0000000000000009,False
+CVE-2022-35405,train,exploited,1,2022-07-19 15:15:08.680,2022-09-22,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-26138,train,exploited,1,2022-07-20 18:15:08.617,2022-07-29,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-1096,train,exploited,1,2022-07-23 00:15:08.333,2022-03-28,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-1364,train,exploited,1,2022-07-26 22:15:09.147,2022-04-15,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-2294,train,exploited,1,2022-07-28 02:15:07.797,2022-08-25,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-34713,train,exploited,1,2022-08-09 20:15:11.487,2022-08-09,True,,True,False,False,False,False,False,0.859345320728602,False
+CVE-2022-0028,train,exploited,1,2022-08-10 16:15:08.343,2022-08-22,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-37042,train,exploited,1,2022-08-12 15:15:16.053,2022-08-11,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-36804,train,exploited,1,2022-08-25 06:15:09.077,2022-09-30,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-36537,train,exploited,1,2022-08-26 20:15:08.303,2023-02-27,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-27593,train,exploited,1,2022-09-08 11:15:19.503,2022-09-08,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-37969,train,exploited,1,2022-09-13 19:15:12.323,2022-09-14,True,,True,False,False,False,False,False,0.7832815020384783,True
+CVE-2022-35914,train,exploited,1,2022-09-19 16:15:11.253,2023-03-07,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-40139,train,exploited,1,2022-09-19 18:15:09.960,2022-09-15,True,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2022-39197,train,exploited,1,2022-09-22 01:15:11.963,2023-03-30,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2022-3236,train,exploited,1,2022-09-23 13:15:10.327,2022-09-23,False,,True,False,False,False,False,False,1.0,False
+CVE-2022-41352,train,exploited,1,2022-09-26 02:15:10.733,2022-10-20,True,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-2856,train,exploited,1,2022-09-26 16:15:11.207,2022-08-18,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-3038,train,exploited,1,2022-09-26 16:15:11.793,2023-03-30,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-3075,train,exploited,1,2022-09-26 16:15:13.463,2022-09-08,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-41040,train,exploited,1,2022-10-03 01:15:08.753,2022-09-30,True,,True,False,False,False,False,False,1.0,False
+CVE-2022-41082,train,exploited,1,2022-10-03 01:15:08.843,2022-09-30,True,,True,False,False,False,False,False,1.0,False
+CVE-2022-41033,train,exploited,1,2022-10-11 19:15:20.567,2022-10-11,True,,True,False,False,False,False,False,1.0,False
+CVE-2022-40684,train,exploited,1,2022-10-18 14:15:09.747,2022-10-11,False,,True,False,False,False,False,False,1.0,False
+CVE-2022-21587,train,exploited,1,2022-10-18 21:15:10.960,2023-02-02,False,,True,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-38181,train,exploited,1,2022-10-25 19:15:11.487,2023-03-30,True,,False,False,False,False,False,False,0.2797211993075161,True
+CVE-2022-3723,train,exploited,1,2022-11-01 23:15:19.710,2022-10-28,True,,False,False,False,False,False,False,0.8746489003544675,False
+CVE-2022-31199,train,exploited,1,2022-11-08 01:15:09.767,2023-07-11,False,,False,False,False,False,False,False,0.9999999999999994,False
+CVE-2022-41049,train,exploited,1,2022-11-09 22:15:19.567,2022-11-14,True,,True,False,False,False,False,False,0.798168227435278,True
+CVE-2022-41073,train,exploited,1,2022-11-09 22:15:21.207,2022-11-08,True,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-41080,train,exploited,1,2022-11-09 22:15:21.550,2023-01-10,True,,True,False,False,False,False,False,0.7284998976510639,True
+CVE-2022-41091,train,exploited,1,2022-11-09 22:15:22.093,2022-11-08,True,,True,False,False,False,False,False,0.798168227435278,True
+CVE-2022-41125,train,exploited,1,2022-11-09 22:15:25.307,2022-11-08,True,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-41128,train,exploited,1,2022-11-09 22:15:25.453,2022-11-08,True,,True,False,False,False,False,False,0.7772660491999568,True
+CVE-2022-40765,train,exploited,1,2022-11-22 01:15:31.847,2023-02-21,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-41223,train,exploited,1,2022-11-22 01:15:32.897,2023-02-21,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-4135,train,exploited,1,2022-11-25 01:15:09.957,2022-11-28,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-4262,train,exploited,1,2022-12-02 21:15:12.247,2022-12-05,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-46169,train,exploited,1,2022-12-05 21:15:10.527,2023-02-16,True,,True,True,False,False,False,False,1.0,False
+CVE-2022-27518,train,exploited,1,2022-12-13 17:15:14.350,2022-12-13,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-44698,train,exploited,1,2022-12-13 19:15:14.403,2022-12-13,True,,True,False,False,False,False,False,1.0,False
+CVE-2022-26485,train,exploited,1,2022-12-22 20:15:22.563,2022-03-07,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-26486,train,exploited,1,2022-12-22 20:15:22.797,2022-03-07,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-42475,train,exploited,1,2023-01-02 09:15:09.490,2022-12-13,True,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2022-44877,train,exploited,1,2023-01-05 23:15:09.150,2023-01-17,True,,False,False,False,False,False,False,0.5064815165384863,True
+CVE-2023-21674,train,exploited,1,2023-01-10 22:15:16.307,2023-01-10,True,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-22952,train,exploited,1,2023-01-11 09:15:08.787,2023-02-02,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-21839,train,exploited,1,2023-01-18 00:15:13.450,2023-05-01,False,,True,False,False,False,False,False,1.0000000000000004,False
+CVE-2022-47966,train,exploited,1,2023-01-18 18:15:10.570,2023-01-23,True,,False,False,False,False,False,False,0.5078847896254801,True
+CVE-2023-21608,train,exploited,1,2023-01-18 19:15:11.877,2023-10-10,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-0266,train,exploited,1,2023-01-30 14:15:10.500,2023-03-30,True,,True,True,False,False,False,False,0.9999999999999994,False
+CVE-2023-0669,train,exploited,1,2023-02-06 20:15:14.300,2023-02-10,True,,False,True,False,False,False,False,0.9288027149123623,False
+CVE-2022-24990,train,exploited,1,2023-02-07 18:15:09.100,2023-02-10,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-25717,train,exploited,1,2023-02-13 20:15:10.973,2023-05-12,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-21715,train,exploited,1,2023-02-14 20:15:14.280,2023-02-14,True,,True,False,False,False,False,False,0.7436678304596531,True
+CVE-2023-23376,train,exploited,1,2023-02-14 20:15:16.907,2023-02-14,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2023-21823,train,exploited,1,2023-02-14 21:15:12.297,2023-02-14,False,,True,True,False,True,False,False,1.0000000000000004,False
+CVE-2023-23752,train,exploited,1,2023-02-16 17:15:10.603,2024-01-08,False,,False,False,False,False,False,False,0.9999999999999994,False
+CVE-2022-47986,train,exploited,1,2023-02-17 16:15:10.873,2023-02-21,True,,True,True,False,False,False,False,0.9611534164375328,False
+CVE-2019-8720,train,exploited,1,2023-03-06 23:15:10.287,2022-05-23,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-41328,train,exploited,1,2023-03-07 17:15:12.093,2023-03-14,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-27532,train,exploited,1,2023-03-10 22:15:10.557,2023-08-22,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-23397,train,exploited,1,2023-03-14 17:15:13.263,2023-03-14,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-24880,train,exploited,1,2023-03-14 17:15:17.683,2023-03-14,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-1389,train,exploited,1,2023-03-15 23:15:09.403,2023-05-01,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2023-28432,train,exploited,1,2023-03-22 21:15:18.257,2023-04-21,True,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2023-28434,train,exploited,1,2023-03-22 21:15:18.427,2023-09-19,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-26359,train,exploited,1,2023-03-23 20:15:15.167,2023-08-21,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-26360,train,exploited,1,2023-03-23 20:15:15.263,2023-03-15,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-42948,train,exploited,1,2023-03-24 14:15:09.927,2023-03-30,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2023-20963,train,exploited,1,2023-03-24 20:15:10.010,2023-04-13,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2023-1671,train,exploited,1,2023-04-04 10:15:07.197,2023-11-16,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-26083,train,exploited,1,2023-04-06 16:15:07.843,2023-04-07,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-29492,train,exploited,1,2023-04-11 05:15:07.393,2023-04-13,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2023-28229,train,exploited,1,2023-04-11 21:15:23.387,2023-10-04,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-28252,train,exploited,1,2023-04-11 21:15:25.137,2023-04-11,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2023-2033,train,exploited,1,2023-04-14 19:15:09.453,2023-04-17,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-2136,train,exploited,1,2023-04-19 04:15:31.607,2023-04-21,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-27350,train,exploited,1,2023-04-20 16:15:07.653,2023-04-21,True,,True,True,False,False,False,False,0.9821878245210209,False
+CVE-2023-27524,train,exploited,1,2023-04-24 16:15:07.843,2024-01-08,True,,True,True,False,False,False,False,0.8059826194214225,False
+CVE-2023-28771,train,exploited,1,2023-04-25 02:15:08.743,2023-05-31,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-29552,train,exploited,1,2023-04-25 16:15:09.537,2023-11-08,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2023-21492,train,exploited,1,2023-05-04 21:15:10.070,2023-05-19,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-24955,train,exploited,1,2023-05-09 18:15:13.317,2024-03-26,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2023-29336,train,exploited,1,2023-05-09 18:15:13.840,2023-05-09,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-33009,train,exploited,1,2023-05-24 13:15:09.560,2023-06-05,True,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2023-33010,train,exploited,1,2023-05-24 13:15:09.640,2023-06-05,False,,True,True,False,False,False,False,0.9999999999999994,False
+CVE-2023-33246,train,exploited,1,2023-05-24 15:15:09.553,2023-09-06,True,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-2868,train,exploited,1,2023-05-24 19:15:09.363,2023-05-26,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-32315,train,exploited,1,2023-05-26 23:15:16.643,2023-08-24,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-3079,train,exploited,1,2023-06-05 22:15:12.383,2023-06-07,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-20887,train,exploited,1,2023-06-07 15:15:09.190,2023-06-22,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-27997,train,exploited,1,2023-06-13 09:15:16.613,2023-06-13,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2023-20867,train,exploited,1,2023-06-13 17:15:14.070,2023-06-23,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-29357,train,exploited,1,2023-06-14 00:15:09.903,2024-01-10,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-29360,train,exploited,1,2023-06-14 00:15:10.067,2024-02-29,True,,True,True,False,True,False,False,0.2245239456164064,True
+CVE-2023-27992,train,exploited,1,2023-06-19 12:15:09.433,2023-06-23,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-21237,train,exploited,1,2023-06-28 18:15:16.560,2024-03-05,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2023-24489,train,exploited,1,2023-07-10 22:15:09.197,2023-08-16,True,,True,True,False,False,False,False,1.0,False
+CVE-2023-32046,train,exploited,1,2023-07-11 18:15:13.313,2023-07-11,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-32049,train,exploited,1,2023-07-11 18:15:13.430,2023-07-11,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-35311,train,exploited,1,2023-07-11 18:15:17.177,2023-07-11,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-36874,train,exploited,1,2023-07-11 18:15:20.733,2023-07-11,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2023-36884,train,exploited,1,2023-07-11 19:15:09.623,2023-07-17,True,,True,True,False,True,False,False,0.08121116037058326,True
+CVE-2023-29298,train,exploited,1,2023-07-12 16:15:11.623,2023-07-20,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2023-29300,train,exploited,1,2023-07-12 16:15:11.733,2024-01-08,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-3519,train,exploited,1,2023-07-19 18:15:11.513,2023-07-19,True,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-38203,train,exploited,1,2023-07-20 16:15:12.180,2024-01-08,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-35078,train,exploited,1,2023-07-25 07:15:10.897,2023-07-25,True,,True,False,False,False,False,True,0.1456002022081712,True
+CVE-2023-37580,train,exploited,1,2023-07-31 16:15:10.327,2023-07-27,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-35081,train,exploited,1,2023-08-03 18:15:11.303,2023-07-31,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-38180,train,exploited,1,2023-08-08 19:15:10.367,2023-08-09,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-35082,train,exploited,1,2023-08-15 16:15:11.633,2024-01-18,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-36844,train,exploited,1,2023-08-17 20:15:10.267,2023-11-13,True,,True,True,False,False,False,False,0.9113338734088975,False
+CVE-2023-36845,train,exploited,1,2023-08-17 20:15:10.360,2023-11-13,True,,True,True,False,False,False,False,0.7046825580446193,True
+CVE-2023-36846,train,exploited,1,2023-08-17 20:15:10.457,2023-11-13,True,,True,True,False,False,False,False,0.9528059630925347,False
+CVE-2023-36847,train,exploited,1,2023-08-17 20:15:10.553,2023-11-13,True,,True,True,False,False,False,False,0.9672288274775597,False
+CVE-2023-38035,train,exploited,1,2023-08-21 17:15:47.457,2023-08-22,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-41265,train,exploited,1,2023-08-29 23:15:09.170,2023-12-07,False,,True,False,False,False,False,False,1.0000000000000009,False
+CVE-2023-41266,train,exploited,1,2023-08-29 23:15:09.380,2023-12-07,False,,True,False,False,False,False,False,1.0000000000000007,False
+CVE-2023-4762,train,exploited,1,2023-09-05 22:15:09.677,2024-02-06,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-20269,train,exploited,1,2023-09-06 18:15:08.303,2023-09-13,False,,True,True,False,True,False,False,0.9999999999999996,False
+CVE-2023-35674,train,exploited,1,2023-09-11 21:15:42.193,2023-09-13,False,,False,False,False,False,False,False,0.9999999999999994,False
+CVE-2023-4863,train,exploited,1,2023-09-12 15:15:24.327,2023-09-13,True,,False,False,False,False,False,False,0.8492795508828898,False
+CVE-2023-36761,train,exploited,1,2023-09-12 17:15:11.987,2023-09-12,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-36802,train,exploited,1,2023-09-12 17:15:15.487,2023-09-12,False,,True,True,False,True,False,False,0.9999999999999997,False
+CVE-2023-26369,train,exploited,1,2023-09-13 09:15:13.007,2023-09-14,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-38205,train,exploited,1,2023-09-14 08:15:07.767,2023-07-20,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-41179,train,exploited,1,2023-09-19 14:15:21.343,2023-09-21,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-42793,train,exploited,1,2023-09-19 17:15:08.330,2023-10-04,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-43770,train,exploited,1,2023-09-22 06:15:10.090,2024-02-12,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2023-36851,train,exploited,1,2023-09-27 15:18:54.877,2023-11-13,True,,True,True,False,False,False,False,0.9301707600672716,False
+CVE-2023-40044,train,exploited,1,2023-09-27 15:18:57.307,2023-10-05,True,,True,True,False,False,False,False,0.937652523845728,False
+CVE-2023-20109,train,exploited,1,2023-09-27 18:15:10.860,2023-10-10,False,,True,True,False,True,False,False,1.0000000000000007,False
+CVE-2023-5217,train,exploited,1,2023-09-28 16:15:10.980,2023-10-02,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-4211,train,exploited,1,2023-10-01 18:15:09.927,2023-10-03,True,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-4911,train,exploited,1,2023-10-03 18:15:10.463,2023-11-21,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2023-22515,train,exploited,1,2023-10-04 14:15:10.440,2023-10-05,True,,True,False,False,False,False,False,0.9635144576887216,False
+CVE-2023-4966,train,exploited,1,2023-10-10 14:15:10.977,2023-10-18,True,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-36563,train,exploited,1,2023-10-10 18:15:13.003,2023-10-10,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2023-36584,train,exploited,1,2023-10-10 18:15:14.280,2023-11-16,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-41763,train,exploited,1,2023-10-10 18:15:18.150,2023-10-10,False,,True,True,False,True,False,False,1.0000000000000004,False
+CVE-2023-20198,train,exploited,1,2023-10-16 16:15:10.023,2023-10-16,True,,True,True,False,True,False,False,0.2985092040310223,True
+CVE-2023-5631,train,exploited,1,2023-10-18 15:15:08.727,2023-10-26,True,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-20273,train,exploited,1,2023-10-25 18:17:23.017,2023-10-23,True,,True,True,False,True,False,False,1.0,False
+CVE-2023-34048,train,exploited,1,2023-10-25 18:17:27.897,2024-01-22,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-43208,train,exploited,1,2023-10-26 17:15:09.033,2024-05-20,True,,False,False,False,False,False,False,0.8007926059256346,False
+CVE-2023-46747,train,exploited,1,2023-10-26 21:15:08.097,2023-10-31,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-46748,train,exploited,1,2023-10-26 21:15:08.177,2023-10-31,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-46604,train,exploited,1,2023-10-27 15:15:14.017,2023-11-02,True,,True,True,False,False,False,False,0.792352467199899,True
+CVE-2023-22518,train,exploited,1,2023-10-31 15:15:08.573,2023-11-07,True,,True,False,False,False,False,False,0.7240202390472222,True
+CVE-2023-36025,train,exploited,1,2023-11-14 18:15:31.867,2023-11-14,False,,True,False,False,False,False,False,1.0,False
+CVE-2023-36033,train,exploited,1,2023-11-14 18:15:32.677,2023-11-14,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2023-36036,train,exploited,1,2023-11-14 18:15:33.033,2023-11-14,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-49103,train,exploited,1,2023-11-21 22:15:08.277,2023-11-30,False,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-6345,train,exploited,1,2023-11-29 12:15:07.077,2023-11-30,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2023-33063,train,exploited,1,2023-12-05 03:15:12.067,2023-12-05,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-33106,train,exploited,1,2023-12-05 03:15:14.673,2023-12-05,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-33107,train,exploited,1,2023-12-05 03:15:14.860,2023-12-05,False,,True,True,False,True,False,False,1.0,False
+CVE-2023-6448,train,exploited,1,2023-12-05 18:15:12.643,2023-12-11,True,,True,True,False,False,False,False,0.4810034508545934,True
+CVE-2023-49897,train,exploited,1,2023-12-06 07:15:41.883,2023-12-21,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-47565,train,exploited,1,2023-12-08 16:15:16.367,2023-12-21,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-7024,train,exploited,1,2023-12-21 23:15:11.213,2024-01-02,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-7101,train,exploited,1,2023-12-24 22:15:07.983,2024-01-02,True,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-2586,val,exploited,1,2024-01-08 18:15:44.620,2024-06-26,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-7028,val,exploited,1,2024-01-12 14:15:49.420,2024-05-01,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-46805,val,exploited,1,2024-01-12 17:15:09.530,2024-01-10,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-21887,val,exploited,1,2024-01-12 17:15:10.017,2024-01-10,False,,True,False,False,False,False,False,0.9999999999999998,False
+CVE-2023-22527,val,exploited,1,2024-01-16 05:15:08.290,2024-01-24,True,,True,False,False,False,False,False,0.7753577416846775,True
+CVE-2024-0519,val,exploited,1,2024-01-16 22:15:37.753,2024-01-17,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-6548,val,exploited,1,2024-01-17 20:15:50.627,2024-01-17,True,,True,True,False,False,False,False,0.029201229101253747,True
+CVE-2023-6549,val,exploited,1,2024-01-17 21:15:11.690,2024-01-17,True,,True,True,False,False,False,False,0.13886272007547018,True
+CVE-2024-23222,val,exploited,1,2024-01-23 01:15:11.500,2024-01-23,True,2024-01-23 01:15:11.500,False,False,False,False,False,True,0.7531475976774206,True
+CVE-2024-23897,val,exploited,1,2024-01-24 18:15:09.370,2024-08-19,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-1086,val,exploited,1,2024-01-31 13:15:10.827,2024-05-30,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-21893,val,exploited,1,2024-01-31 18:15:47.437,2024-01-31,False,,True,False,False,False,False,False,0.9999999999999998,False
+CVE-2024-21762,val,exploited,1,2024-02-09 09:15:08.087,2024-02-09,True,,True,True,False,False,False,False,0.5329589196390366,True
+CVE-2024-21338,val,exploited,1,2024-02-13 18:15:49.083,2024-03-04,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2024-21351,val,exploited,1,2024-02-13 18:15:51.333,2024-02-13,False,,True,True,False,True,False,False,1.0,False
+CVE-2024-21410,val,exploited,1,2024-02-13 18:15:59.680,2024-02-15,False,,True,True,False,True,False,False,1.0,False
+CVE-2024-21412,val,exploited,1,2024-02-13 18:15:59.903,2024-02-13,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2024-21413,val,exploited,1,2024-02-13 18:16:00.137,2025-02-06,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2024-23113,val,exploited,1,2024-02-15 14:15:46.503,2024-10-09,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-1709,val,exploited,1,2024-02-21 16:15:50.420,2024-02-22,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-1212,val,exploited,1,2024-02-21 18:15:50.417,2024-11-18,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-27198,val,exploited,1,2024-03-04 18:15:09.040,2024-03-07,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-48788,val,exploited,1,2024-03-12 15:15:46.973,2024-03-25,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2024-26169,val,exploited,1,2024-03-12 17:15:56.173,2024-06-13,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2024-20767,val,exploited,1,2024-03-18 12:15:06.870,2024-12-16,True,,True,True,False,False,False,False,0.5595591610497341,True
+CVE-2024-29059,val,exploited,1,2024-03-23 00:15:09.150,2025-02-04,False,,True,True,False,True,False,False,1.0000000000000002,False
+CVE-2024-3272,val,exploited,1,2024-04-04 01:15:50.123,2024-04-11,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-3273,val,exploited,1,2024-04-04 01:15:50.387,2024-04-11,True,,True,True,False,False,False,False,0.9111283964898008,False
+CVE-2024-29745,val,exploited,1,2024-04-05 20:15:08.253,2024-04-04,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-29748,val,exploited,1,2024-04-05 20:15:08.407,2024-04-04,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-29988,val,exploited,1,2024-04-09 17:16:01.830,2024-04-30,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-3400,val,exploited,1,2024-04-12 08:15:06.230,2024-04-12,True,,True,True,False,False,False,False,0.7963237393172182,True
+CVE-2024-27348,val,exploited,1,2024-04-22 14:15:07.420,2024-09-18,True,,False,False,False,False,False,False,1.0,False
+CVE-2024-4040,val,exploited,1,2024-04-22 20:15:07.803,2024-04-24,True,,True,True,False,False,False,False,0.574281747013984,True
+CVE-2024-20353,val,exploited,1,2024-04-24 19:15:46.723,2024-04-24,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-20359,val,exploited,1,2024-04-24 19:15:46.943,2024-04-24,False,,True,True,False,False,False,False,1.0000000000000009,False
+CVE-2024-32113,val,exploited,1,2024-05-08 15:15:10.227,2024-08-07,True,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-4671,val,exploited,1,2024-05-14 15:44:15.573,2024-05-13,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2024-4761,val,exploited,1,2024-05-14 16:17:35.810,2024-05-16,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-30040,val,exploited,1,2024-05-14 17:17:12.410,2024-05-14,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-30051,val,exploited,1,2024-05-14 17:17:21.763,2024-05-14,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-4947,val,exploited,1,2024-05-15 21:15:09.273,2024-05-20,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-4978,val,exploited,1,2024-05-23 02:15:09.257,2024-05-29,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-5274,val,exploited,1,2024-05-28 15:15:10.443,2024-05-28,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-24919,val,exploited,1,2024-05-28 19:15:10.060,2024-05-30,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-4358,val,exploited,1,2024-05-29 15:16:06.477,2024-06-13,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-23692,val,exploited,1,2024-05-31 10:15:09.330,2024-07-09,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-29824,val,exploited,1,2024-05-31 18:15:11.177,2024-10-02,False,,True,False,False,False,False,False,1.0,False
+CVE-2024-28995,val,exploited,1,2024-06-06 09:15:14.167,2024-07-17,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-37383,val,exploited,1,2024-06-07 04:15:30.463,2024-10-24,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-4610,val,exploited,1,2024-06-07 12:15:09.077,2024-06-12,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-4577,val,exploited,1,2024-06-09 20:15:09.550,2024-06-12,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-36971,val,exploited,1,2024-06-10 09:15:09.127,2024-08-07,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-30088,val,exploited,1,2024-06-11 17:15:56.810,2024-10-15,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-35250,val,exploited,1,2024-06-11 17:16:02.650,2024-12-16,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-34102,val,exploited,1,2024-06-13 09:15:10.380,2024-07-17,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-32896,val,exploited,1,2024-06-13 21:15:54.080,2024-06-13,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-6047,val,exploited,1,2024-06-17 06:15:09.237,2025-05-07,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-37085,val,exploited,1,2024-06-25 15:15:12.377,2024-07-30,False,,True,False,False,False,False,False,1.0,False
+CVE-2024-4885,val,exploited,1,2024-06-25 20:15:12.970,2025-03-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-36401,val,exploited,1,2024-07-01 16:15:04.120,2024-07-15,True,,True,True,False,False,False,False,0.9999186382781939,False
+CVE-2024-20399,val,exploited,1,2024-07-01 17:15:04.383,2024-07-02,True,,True,True,False,False,False,False,0.7765079055542118,True
+CVE-2024-38475,val,exploited,1,2024-07-01 19:15:04.883,2025-05-01,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-38080,val,exploited,1,2024-07-09 17:15:43.410,2024-07-09,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-38094,val,exploited,1,2024-07-09 17:15:46.090,2024-10-22,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38112,val,exploited,1,2024-07-09 17:15:47.860,2024-07-09,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-4879,val,exploited,1,2024-07-10 17:15:12.117,2024-07-29,True,,True,True,True,False,False,False,0.9917559640932088,False
+CVE-2024-5217,val,exploited,1,2024-07-10 17:15:12.373,2024-07-29,False,,True,True,True,False,False,False,0.9999999999999998,False
+CVE-2024-5910,val,exploited,1,2024-07-10 19:15:11.390,2024-11-07,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-45249,val,exploited,1,2024-07-24 14:15:04.867,2024-07-29,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-38856,val,exploited,1,2024-08-05 09:15:56.780,2024-08-27,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-42009,val,exploited,1,2024-08-05 19:15:38.220,2025-06-09,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-27443,val,exploited,1,2024-08-12 15:15:20.283,2025-05-19,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-41710,val,exploited,1,2024-08-12 19:15:16.850,2025-02-12,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-38106,val,exploited,1,2024-08-13 18:15:10.713,2024-08-13,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-38107,val,exploited,1,2024-08-13 18:15:10.963,2024-08-13,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38178,val,exploited,1,2024-08-13 18:15:26.220,2024-08-13,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38189,val,exploited,1,2024-08-13 18:15:27.733,2024-08-13,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-38193,val,exploited,1,2024-08-13 18:15:28.230,2024-08-13,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38213,val,exploited,1,2024-08-13 18:15:30.750,2024-08-13,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-7593,val,exploited,1,2024-08-13 19:15:16.940,2024-09-24,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-28986,val,exploited,1,2024-08-13 23:15:16.627,2024-08-15,True,,True,True,False,False,False,False,0.6752082195418938,True
+CVE-2024-7262,val,exploited,1,2024-08-15 15:15:22.290,2024-09-03,True,,False,True,False,False,False,False,0.6773965945953342,True
+CVE-2024-7965,val,exploited,1,2024-08-21 21:15:08.947,2024-08-28,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-7971,val,exploited,1,2024-08-21 21:15:09.277,2024-08-26,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-28987,val,exploited,1,2024-08-21 22:15:04.350,2024-10-15,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-39717,val,exploited,1,2024-08-22 19:15:09.173,2024-08-23,True,,True,False,False,False,False,False,0.7519134475841476,True
+CVE-2024-40766,val,exploited,1,2024-08-23 07:15:03.643,2024-09-09,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-6670,val,exploited,1,2024-08-29 22:15:05.573,2024-09-16,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-45195,val,exploited,1,2024-09-04 09:15:04.397,2025-02-04,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-20439,val,exploited,1,2024-09-04 17:15:13.210,2025-03-31,True,,True,True,False,False,False,False,0.8141854042207882,False
+CVE-2024-40711,val,exploited,1,2024-09-07 17:15:13.260,2024-10-17,False,,True,False,False,False,False,False,1.0,False
+CVE-2024-38014,val,exploited,1,2024-09-10 17:15:20.320,2024-09-10,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38217,val,exploited,1,2024-09-10 17:15:24.640,2024-09-10,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-38226,val,exploited,1,2024-09-10 17:15:25.267,2024-09-10,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-43461,val,exploited,1,2024-09-10 17:15:33.410,2024-09-16,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-8190,val,exploited,1,2024-09-10 21:15:14.697,2024-09-13,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-38812,val,exploited,1,2024-09-17 18:15:03.920,2024-11-20,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-38813,val,exploited,1,2024-09-17 18:15:04.127,2024-11-20,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-8956,val,exploited,1,2024-09-17 20:15:07.287,2024-11-04,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-8957,val,exploited,1,2024-09-17 21:15:13.423,2024-11-04,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-8963,val,exploited,1,2024-09-19 18:15:10.600,2024-09-19,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-45519,val,exploited,1,2024-10-02 22:15:02.770,2024-10-03,False,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-43047,val,exploited,1,2024-10-07 13:15:15.257,2024-10-08,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-9379,val,exploited,1,2024-10-08 17:15:56.727,2024-10-09,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-9380,val,exploited,1,2024-10-08 17:15:56.970,2024-10-09,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-43572,val,exploited,1,2024-10-08 18:15:24.593,2024-10-08,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-43573,val,exploited,1,2024-10-08 18:15:24.817,2024-10-08,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-9463,val,exploited,1,2024-10-09 17:15:19.973,2024-11-14,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2024-9465,val,exploited,1,2024-10-09 17:15:20.287,2024-11-14,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-9537,val,exploited,1,2024-10-18 15:15:04.170,2024-10-21,False,,True,False,False,False,False,False,1.0,False
+CVE-2024-41713,val,exploited,1,2024-10-21 21:15:06.470,2025-01-07,False,,False,False,False,False,False,False,0.9999999999999994,False
+CVE-2024-47575,val,exploited,1,2024-10-23 15:15:30.707,2024-10-23,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-20481,val,exploited,1,2024-10-23 18:15:11.737,2024-10-24,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-50623,val,exploited,1,2024-10-28 00:15:03.657,2024-12-13,True,,False,True,False,True,False,False,0.27275434970916485,True
+CVE-2024-43451,val,exploited,1,2024-11-12 18:15:22.483,2024-11-12,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-49039,val,exploited,1,2024-11-12 18:15:44.160,2024-11-12,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-8068,val,exploited,1,2024-11-12 18:15:47.450,2025-08-25,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-8069,val,exploited,1,2024-11-12 18:15:47.603,2025-08-25,False,,False,True,False,False,False,False,1.0,False
+CVE-2024-43093,val,exploited,1,2024-11-13 18:15:21.713,2024-11-07,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-11120,val,exploited,1,2024-11-15 02:15:17.757,2025-05-07,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-11182,val,exploited,1,2024-11-15 11:15:10.410,2025-05-19,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-0012,val,exploited,1,2024-11-18 16:15:11.683,2024-11-18,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2024-9474,val,exploited,1,2024-11-18 16:15:29.780,2024-11-18,False,,False,True,False,False,False,False,1.0,False
+CVE-2024-21287,val,exploited,1,2024-11-18 22:15:05.897,2024-11-21,False,,True,False,False,False,False,False,0.9999999999999994,False
+CVE-2024-50302,val,exploited,1,2024-11-19 02:16:32.320,2025-03-04,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-11680,val,exploited,1,2024-11-26 10:15:04.540,2024-12-03,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-49035,val,exploited,1,2024-11-26 20:15:31.763,2025-02-25,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-11667,val,exploited,1,2024-11-27 10:15:04.210,2024-12-03,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-53104,val,exploited,1,2024-12-02 08:15:08.687,2025-02-05,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-55550,val,exploited,1,2024-12-10 19:15:31.110,2025-01-07,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2024-49138,val,exploited,1,2024-12-12 02:04:40.307,2024-12-10,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-55956,val,exploited,1,2024-12-13 21:15:13.767,2024-12-17,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-12356,val,exploited,1,2024-12-17 05:15:06.413,2024-12-19,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-12686,val,exploited,1,2024-12-18 21:15:08.020,2025-01-13,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-56145,val,exploited,1,2024-12-18 21:15:08.530,2025-06-02,True,,False,True,False,False,False,False,0.9990263263936733,False
+CVE-2024-53150,val,exploited,1,2024-12-24 12:15:23.117,2025-04-09,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-3393,val,exploited,1,2024-12-27 10:15:17.270,2024-12-30,False,,False,True,False,False,False,False,1.0,False
+CVE-2024-53197,val,exploited,1,2024-12-27 14:15:27.383,2025-04-09,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2024-12987,val,exploited,1,2024-12-27 16:15:24.143,2025-05-15,False,,True,True,False,False,False,False,0.9999999999999994,False
+CVE-2024-50603,test,exploited,1,2025-01-08 01:15:07.127,2025-01-16,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-0282,test,exploited,1,2025-01-08 23:15:09.763,2025-01-08,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-53704,test,exploited,1,2025-01-09 07:15:27.203,2025-02-18,False,,False,True,False,False,False,False,1.0,False
+CVE-2024-55591,test,exploited,1,2025-01-14 14:15:34.450,2025-01-14,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-13159,test,exploited,1,2025-01-14 18:15:26.243,2025-03-10,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-13160,test,exploited,1,2025-01-14 18:15:26.447,2025-03-10,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-13161,test,exploited,1,2025-01-14 18:15:26.640,2025-03-10,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-21333,test,exploited,1,2025-01-14 18:15:58.530,2025-01-14,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-21334,test,exploited,1,2025-01-14 18:15:58.770,2025-01-14,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-21335,test,exploited,1,2025-01-14 18:15:58.960,2025-01-14,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-57727,test,exploited,1,2025-01-15 23:15:09.650,2025-02-13,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-23209,test,exploited,1,2025-01-18 01:15:07.633,2025-02-20,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-23006,test,exploited,1,2025-01-23 12:15:28.523,2025-01-24,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-0411,test,exploited,1,2025-01-25 05:15:09.533,2025-02-06,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-57968,test,exploited,1,2025-02-03 20:15:36.550,2025-03-10,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-25181,test,exploited,1,2025-02-03 20:15:37.477,2025-03-10,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-52163,test,exploited,1,2025-02-03 21:15:12.060,2025-12-22,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-40890,test,exploited,1,2025-02-04 10:15:08.717,2025-02-11,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-40891,test,exploited,1,2025-02-04 10:15:08.920,2025-02-11,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-0994,test,exploited,1,2025-02-06 16:15:41.493,2025-02-07,True,,False,True,False,False,False,False,0.9521936734326986,False
+CVE-2025-24016,test,exploited,1,2025-02-10 20:15:42.540,2025-06-10,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24472,test,exploited,1,2025-02-11 17:15:34.867,2025-03-18,True,,True,True,False,False,False,False,0.7687580828204039,True
+CVE-2025-21391,test,exploited,1,2025-02-11 18:15:37.723,2025-02-11,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-21418,test,exploited,1,2025-02-11 18:15:40.023,2025-02-11,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-0108,test,exploited,1,2025-02-12 21:15:16.290,2025-02-18,False,,False,True,False,False,False,False,0.9999999999999994,False
+CVE-2025-0111,test,exploited,1,2025-02-12 21:15:16.793,2025-02-20,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-24989,test,exploited,1,2025-02-19 23:15:15.167,2025-02-21,True,,True,True,False,False,False,False,0.9732721462510665,False
+CVE-2025-24893,test,exploited,1,2025-02-20 20:15:46.697,2025-10-30,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-48248,test,exploited,1,2025-03-04 08:15:33.550,2025-03-19,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-22224,test,exploited,1,2025-03-04 12:15:33.687,2025-03-04,False,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-22225,test,exploited,1,2025-03-04 12:15:33.840,2025-03-04,False,,True,False,False,False,False,False,1.0,False
+CVE-2025-22226,test,exploited,1,2025-03-04 12:15:33.973,2025-03-04,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-1316,test,exploited,1,2025-03-05 00:15:35.057,2025-03-19,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24813,test,exploited,1,2025-03-10 17:15:35.067,2025-04-01,True,,False,True,False,False,False,False,0.947150779415123,False
+CVE-2024-54085,test,exploited,1,2025-03-11 14:15:22.893,2025-06-25,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24054,test,exploited,1,2025-03-11 17:16:27.660,2025-04-17,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-24983,test,exploited,1,2025-03-11 17:16:33.890,2025-03-11,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24984,test,exploited,1,2025-03-11 17:16:34.090,2025-03-11,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-24985,test,exploited,1,2025-03-11 17:16:34.303,2025-03-11,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-24991,test,exploited,1,2025-03-11 17:16:35.297,2025-03-11,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24993,test,exploited,1,2025-03-11 17:16:35.797,2025-03-11,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-26633,test,exploited,1,2025-03-11 17:16:43.390,2025-03-11,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-21590,test,exploited,1,2025-03-12 14:15:15.447,2025-03-13,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-27915,test,exploited,1,2025-03-12 15:15:39.900,2025-10-07,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-30066,test,exploited,1,2025-03-15 06:15:12.193,2025-03-18,True,,True,True,False,False,False,False,0.704735109080073,True
+CVE-2025-30154,test,exploited,1,2025-03-19 16:15:33.780,2025-03-24,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-2746,test,exploited,1,2025-03-24 19:15:51.460,2025-10-20,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-2747,test,exploited,1,2025-03-24 19:15:51.967,2025-10-20,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-2783,test,exploited,1,2025-03-26 16:15:23.693,2025-03-27,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-31125,test,exploited,1,2025-03-31 17:15:43.163,2026-01-22,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-22457,test,exploited,1,2025-04-03 16:15:35.370,2025-04-04,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-3248,test,exploited,1,2025-04-07 15:15:44.897,2025-05-05,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-29824,test,exploited,1,2025-04-08 18:16:08.340,2025-04-08,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-32433,test,exploited,1,2025-04-16 22:15:14.373,2025-06-09,False,,True,True,False,False,False,False,1.0000000000000007,False
+CVE-2025-42599,test,exploited,1,2025-04-18 04:15:30.557,2025-04-28,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-34028,test,exploited,1,2025-04-22 17:16:48.027,2025-05-02,True,,False,True,False,False,False,False,0.772886396241108,True
+CVE-2025-1976,test,exploited,1,2025-04-24 03:15:14.820,2025-04-28,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-31324,test,exploited,1,2025-04-24 17:15:35.913,2025-04-29,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-32432,test,exploited,1,2025-04-25 15:15:36.440,2026-03-20,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-3928,test,exploited,1,2025-04-25 16:15:27.817,2025-04-28,True,,True,False,False,False,False,False,0.8451649138360113,False
+CVE-2025-3935,test,exploited,1,2025-04-25 19:15:49.143,2025-06-02,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-27920,test,exploited,1,2025-05-05 16:15:50.857,2025-05-19,False,,True,True,True,True,False,False,1.0,False
+CVE-2025-2775,test,exploited,1,2025-05-07 15:15:57.447,2025-07-22,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-2776,test,exploited,1,2025-05-07 15:15:57.573,2025-07-22,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-35939,test,exploited,1,2025-05-07 23:15:54.103,2025-06-02,True,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-42999,test,exploited,1,2025-05-13 01:15:48.440,2025-05-15,True,,True,True,False,False,False,False,0.844277680140556,False
+CVE-2025-4632,test,exploited,1,2025-05-13 06:15:36.537,2025-05-22,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-32756,test,exploited,1,2025-05-13 15:15:57.113,2025-05-14,True,,True,True,False,False,False,False,0.8055956910731824,False
+CVE-2025-4427,test,exploited,1,2025-05-13 16:15:32.330,2025-05-19,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-4428,test,exploited,1,2025-05-13 16:15:32.463,2025-05-19,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-30397,test,exploited,1,2025-05-13 17:16:02.370,2025-05-13,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-30400,test,exploited,1,2025-05-13 17:16:02.537,2025-05-13,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-32701,test,exploited,1,2025-05-13 17:16:02.710,2025-05-13,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-32706,test,exploited,1,2025-05-13 17:16:03.607,2025-05-13,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-32709,test,exploited,1,2025-05-13 17:16:04.020,2025-05-13,True,,True,True,False,False,False,False,0.9111332378342855,False
+CVE-2025-4008,test,exploited,1,2025-05-21 16:15:33.987,2025-10-02,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-34026,test,exploited,1,2025-05-21 22:15:50.510,2026-01-22,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-49113,test,exploited,1,2025-06-02 05:15:53.420,2026-02-20,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-5086,test,exploited,1,2025-06-02 18:15:25.010,2025-09-11,True,,True,True,False,False,False,False,0.9514540580465741,False
+CVE-2025-5419,test,exploited,1,2025-06-03 00:15:21.043,2025-06-05,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-21480,test,exploited,1,2025-06-03 06:15:26.190,2025-06-03,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-27038,test,exploited,1,2025-06-03 06:15:27.133,2025-06-03,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-21479,test,exploited,1,2025-06-03 07:15:20.933,2025-06-03,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-47827,test,exploited,1,2025-06-05 14:15:32.263,2025-10-14,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-33053,test,exploited,1,2025-06-10 17:22:18.853,2025-06-10,True,,True,True,False,False,False,False,0.7971482754887912,True
+CVE-2025-33073,test,exploited,1,2025-06-10 17:23:02.967,2025-10-20,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-5777,test,exploited,1,2025-06-17 13:15:21.523,2025-07-10,True,,False,True,False,False,False,False,0.35089411514770796,True
+CVE-2025-6218,test,exploited,1,2025-06-21 01:15:29.123,2025-12-09,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-48700,test,exploited,1,2025-06-23 15:15:27.930,2026-04-20,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-32975,test,exploited,1,2025-06-24 15:15:23.710,2026-04-20,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2025-6543,test,exploited,1,2025-06-25 13:15:27.293,2025-06-30,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-20281,test,exploited,1,2025-06-25 16:15:26.017,2025-07-28,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-32463,test,exploited,1,2025-06-30 21:15:30.257,2025-09-29,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-6554,test,exploited,1,2025-06-30 22:15:29.873,2025-07-02,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-49704,test,exploited,1,2025-07-08 17:15:57.867,2025-07-22,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-49706,test,exploited,1,2025-07-08 17:15:58.250,2025-07-22,True,,True,True,False,False,False,False,0.6970688634426764,True
+CVE-2025-48384,test,exploited,1,2025-07-08 19:15:42.800,2025-08-25,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-47812,test,exploited,1,2025-07-10 17:15:47.210,2025-07-14,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-47813,test,exploited,1,2025-07-10 17:15:47.403,2026-03-16,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-6558,test,exploited,1,2025-07-15 18:15:24.533,2025-07-22,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-20337,test,exploited,1,2025-07-16 17:15:30.573,2025-07-28,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-25257,test,exploited,1,2025-07-17 16:15:34.723,2025-07-18,True,,True,True,False,False,False,False,0.7786978969551002,True
+CVE-2025-54068,test,exploited,1,2025-07-17 19:15:25.470,2026-03-20,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-54313,test,exploited,1,2025-07-19 17:15:23.733,2026-01-22,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-53770,test,exploited,1,2025-07-20 01:15:30.777,2025-07-20,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-38352,test,exploited,1,2025-07-22 08:15:23.577,2025-09-04,False,,True,False,True,False,False,False,0.9999999999999996,False
+CVE-2025-31277,test,exploited,1,2025-07-30 00:15:30.830,2026-03-20,True,,False,False,False,False,False,False,0.9039879007964808,False
+CVE-2025-6204,test,exploited,1,2025-08-04 10:15:27.800,2025-10-28,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-6205,test,exploited,1,2025-08-04 10:15:28.057,2025-10-28,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-54948,test,exploited,1,2025-08-05 13:15:28.487,2025-08-18,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-54253,test,exploited,1,2025-08-05 17:15:29.283,2025-10-15,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-8875,test,exploited,1,2025-08-14 15:15:43.020,2025-08-13,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-8876,test,exploited,1,2025-08-14 15:15:43.170,2025-08-13,False,,False,True,False,False,False,False,1.0,False
+CVE-2025-7775,test,exploited,1,2025-08-26 13:15:32.870,2025-08-26,False,,False,True,False,False,False,False,1.0,False
+CVE-2025-57819,test,exploited,1,2025-08-28 17:15:36.790,2025-08-29,False,,False,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-9377,test,exploited,1,2025-08-29 18:15:43.220,2025-09-03,False,,False,True,False,False,False,False,1.0,False
+CVE-2025-53690,test,exploited,1,2025-09-03 20:15:33.473,2025-09-04,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-48543,test,exploited,1,2025-09-04 19:15:40.780,2025-09-04,False,,False,False,False,False,False,False,1.0,False
+CVE-2025-54236,test,exploited,1,2025-09-09 14:15:46.563,2025-10-24,True,,True,True,False,False,False,False,0.916543719374687,False
+CVE-2025-21042,test,exploited,1,2025-09-12 08:15:44.743,2025-11-10,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-21043,test,exploited,1,2025-09-12 08:15:44.920,2025-10-02,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-9242,test,exploited,1,2025-09-17 08:15:33.960,2025-11-12,True,,False,True,False,False,False,False,0.720240024772348,True
+CVE-2025-10035,test,exploited,1,2025-09-18 22:15:41.857,2025-09-29,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-48703,test,exploited,1,2025-09-19 18:15:36.620,2025-11-04,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-59689,test,exploited,1,2025-09-19 20:15:40.340,2025-09-29,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-26399,test,exploited,1,2025-09-23 05:15:35.777,2026-03-09,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-10585,test,exploited,1,2025-09-24 17:15:39.473,2025-09-23,False,,False,True,False,False,False,False,1.0,False
+CVE-2025-20352,test,exploited,1,2025-09-24 18:15:36.930,2025-09-29,True,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-20333,test,exploited,1,2025-09-25 16:15:32.073,2025-09-25,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-20362,test,exploited,1,2025-09-25 16:15:32.280,2025-09-25,True,,True,True,False,False,False,False,0.7687961835027185,True
+CVE-2025-41244,test,exploited,1,2025-09-29 17:15:30.843,2025-10-30,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-61882,test,exploited,1,2025-10-05 04:15:40.340,2025-10-06,False,,True,False,False,False,False,False,1.0,False
+CVE-2025-11371,test,exploited,1,2025-10-09 17:15:58.507,2025-11-04,False,,False,False,False,False,False,False,1.0,False
+CVE-2025-61884,test,exploited,1,2025-10-12 03:15:34.720,2025-10-20,False,,True,False,False,False,False,False,1.0000000000000004,False
+CVE-2025-39964,test,exploited,1,2025-10-13 14:15:34.737,2026-09-18,False,,True,False,True,False,False,False,1.0,False
+CVE-2025-24990,test,exploited,1,2025-10-14 17:15:39.193,2025-10-14,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-59230,test,exploited,1,2025-10-14 17:16:04.173,2025-10-14,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-59287,test,exploited,1,2025-10-14 17:16:11.670,2025-10-24,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-53521,test,exploited,1,2025-10-15 14:15:48.377,2026-03-27,True,,True,True,False,False,False,False,0.7473716224274247,True
+CVE-2025-61932,test,exploited,1,2025-10-20 08:15:33.303,2025-10-22,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-61757,test,exploited,1,2025-10-21 20:20:52.117,2025-11-21,False,,True,False,False,False,False,False,1.0000000000000007,False
+CVE-2025-11953,test,exploited,1,2025-11-03 17:15:32.677,2026-02-05,True,,True,True,False,False,False,False,0.9921563945808087,False
+CVE-2023-43000,test,exploited,1,2025-11-05 19:15:47.937,2026-03-05,True,,False,False,False,False,False,False,0.977722240323781,False
+CVE-2025-64328,test,exploited,1,2025-11-07 04:15:47.397,2026-02-03,False,,False,True,False,False,False,False,1.0,False
+CVE-2025-12480,test,exploited,1,2025-11-10 15:15:36.527,2025-11-12,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-60710,test,exploited,1,2025-11-11 18:15:39.073,2026-04-13,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-62215,test,exploited,1,2025-11-11 18:15:48.920,2025-11-12,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2023-29388,train,control,0,2023-04-07 15:15:08.470,,True,,True,True,False,False,False,False,1.0,False
+CVE-2022-42516,train,control,0,2022-12-16 16:15:23.267,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2023-22346,train,control,0,2023-02-13 02:21:06.827,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-41692,train,control,0,2022-11-18 19:15:30.183,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-23488,train,control,0,2022-12-17 01:15:09.293,,True,,True,True,False,False,False,False,1.0,False
+CVE-2023-4061,train,control,0,2023-11-08 01:15:08.693,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2020-22985,train,control,0,2022-05-12 20:15:13.043,,False,,False,False,False,False,False,False,0.9999999999999994,False
+CVE-2021-23166,train,control,0,2023-04-25 19:15:09.140,,False,,True,True,False,True,False,False,0.9999999999999997,False
+CVE-2021-42019,train,control,0,2022-03-08 12:15:11.003,,True,,True,True,True,False,False,False,0.3272313861908352,True
+CVE-2022-33075,train,control,0,2022-07-05 18:15:08.150,,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-7059,train,control,0,2023-12-22 05:15:14.323,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-48221,train,control,0,2023-04-04 15:15:08.717,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-35884,train,control,0,2022-10-25 17:15:54.960,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2021-42379,train,control,0,2021-11-15 21:15:07.807,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-49954,train,control,0,2023-12-25 08:15:07.933,,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-38475,train,control,0,2022-12-22 20:15:36.987,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-28831,train,control,0,2023-09-11 14:15:08.267,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-6347,train,control,0,2023-11-29 12:15:07.357,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-44020,train,control,0,2023-09-27 15:19:35.293,,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-34193,train,control,0,2022-06-23 17:15:16.730,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2022-23911,train,control,0,2022-02-28 09:15:09.353,,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2021-44899,train,control,0,2022-02-04 11:15:09.207,,False,,False,False,False,False,False,False,1.0000000000000007,False
+CVE-2023-44171,train,control,0,2023-09-27 15:19:38.657,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-6201,train,control,0,2023-11-28 12:15:07.443,,True,,True,True,False,False,False,False,1.0,False
+CVE-2023-34039,train,control,0,2023-08-29 18:15:08.680,,False,,True,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-33713,train,control,0,2022-07-12 14:15:18.553,,False,,False,True,False,False,False,False,1.0,False
+CVE-2022-38342,train,control,0,2022-09-13 20:15:09.833,,True,,True,False,False,False,False,False,0.9971532658038113,False
+CVE-2022-20007,train,control,0,2022-05-10 20:15:08.980,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2021-36206,train,control,0,2022-10-28 02:15:16.730,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-36521,train,control,0,2023-07-11 10:15:10.897,,False,,True,True,False,False,False,False,1.0,False
+CVE-2022-23813,train,control,0,2023-01-11 08:15:13.467,,True,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-25811,train,control,0,2023-02-21 21:15:11.423,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2022-26730,train,control,0,2022-11-01 20:15:17.600,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-21707,train,control,0,2023-02-14 20:15:13.977,,False,,True,True,False,True,False,False,1.0,False
+CVE-2022-29236,train,control,0,2022-06-02 00:15:08.483,,True,,True,True,False,False,False,False,0.9856818864765927,False
+CVE-2023-26773,train,control,0,2023-04-10 21:15:07.220,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-4652,train,control,0,2023-03-13 17:15:11.933,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-22539,train,control,0,2022-02-09 23:15:18.763,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-22048,train,control,0,2022-07-12 23:15:10.503,,True,,True,False,False,False,False,False,1.0000000000000004,False
+CVE-2023-29302,train,control,0,2023-06-15 19:15:11.387,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-36452,train,control,0,2022-10-25 19:15:10.787,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-37073,train,control,0,2022-08-25 14:15:12.247,,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-27264,train,control,0,2023-02-27 15:15:11.927,,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-4227,train,control,0,2022-12-26 13:15:13.777,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-25439,train,control,0,2022-03-18 21:15:08.247,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-40554,train,control,0,2023-09-06 09:15:08.587,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-35917,train,control,0,2022-08-01 22:15:10.157,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2023-24479,train,control,0,2023-10-11 16:15:12.640,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2022-2533,train,control,0,2022-10-17 16:15:21.203,,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2021-41614,train,control,0,2023-04-18 12:15:07.430,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2021-42686,train,control,0,2021-12-07 21:15:08.530,,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-21675,train,control,0,2022-01-12 19:15:09.117,,True,,True,True,False,False,False,False,0.9904583283998848,False
+CVE-2023-5058,train,control,0,2023-12-07 23:15:07.490,,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-34637,train,control,0,2023-09-05 22:15:08.577,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-37679,train,control,0,2022-09-02 05:15:07.610,,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-30308,train,control,0,2022-06-13 14:15:09.097,,True,,True,True,False,False,False,False,0.9680621358215067,False
+CVE-2022-24522,train,control,0,2022-03-09 17:15:16.237,,True,,True,False,False,False,False,False,1.0,False
+CVE-2022-39287,train,control,0,2022-10-07 20:15:15.060,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-22727,train,control,0,2023-01-17 21:15:16.550,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-34410,train,control,0,2023-03-16 12:15:10.210,,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-29732,train,control,0,2023-05-30 20:15:10.273,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2023-0651,train,control,0,2023-02-02 16:19:35.040,,True,,True,True,False,False,False,False,0.9531171502851497,False
+CVE-2021-1029,train,control,0,2021-12-15 19:15:14.333,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-26938,train,control,0,2022-05-10 21:15:10.800,,True,,True,False,False,False,False,False,0.7267765186687511,True
+CVE-2023-47440,train,control,0,2023-12-07 18:15:08.080,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-29000,train,control,0,2023-04-04 13:15:09.067,,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-2384,train,control,0,2023-04-28 18:15:26.530,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2021-42885,train,control,0,2022-06-03 11:15:12.477,,False,,False,False,False,False,False,False,1.0,False
+CVE-2021-35249,train,control,0,2022-05-17 20:15:07.997,,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-21767,train,control,0,2023-01-10 22:15:19.303,,True,,True,True,False,True,False,False,1.0,False
+CVE-2023-38826,train,control,0,2023-12-25 08:15:07.630,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-30338,train,control,0,2023-05-10 14:15:11.573,,False,,True,True,False,True,False,False,0.9999999999999999,False
+CVE-2023-2689,train,control,0,2023-05-14 08:15:18.897,,False,,True,True,False,False,False,False,0.9999999999999994,False
+CVE-2023-31273,train,control,0,2023-11-14 19:15:24.887,,False,,True,True,False,False,False,False,1.0,False
+CVE-2022-32407,train,control,0,2022-10-27 19:15:17.480,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2020-36610,train,control,0,2022-12-08 10:15:11.173,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2022-20063,train,control,0,2022-04-11 20:15:18.760,,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-30378,train,control,0,2023-04-24 15:15:09.223,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2023-39238,train,control,0,2023-09-07 08:15:07.533,,True,,True,True,False,False,False,False,0.8827024183834256,False
+CVE-2021-42310,train,control,0,2021-12-15 15:15:09.017,,True,,True,False,True,False,False,False,0.5592687534829501,True
+CVE-2021-46368,train,control,0,2022-02-17 12:15:07.693,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2021-41599,train,control,0,2022-02-18 00:15:07.397,,False,,False,True,False,False,False,False,1.0,False
+CVE-2023-46100,train,control,0,2023-11-20 12:15:08.550,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2023-51048,train,control,0,2023-12-21 16:15:10.797,,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-20003,train,control,0,2023-05-18 03:15:09.477,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-26387,train,control,0,2023-04-12 22:15:18.217,,False,,True,True,False,False,False,False,1.0,False
+CVE-2022-21865,train,control,0,2022-01-11 21:15:10.587,,True,,True,False,False,False,False,False,0.9999999999999997,False
+CVE-2022-22730,train,control,0,2022-08-18 20:15:10.470,,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2022-35459,train,control,0,2022-08-16 21:15:11.937,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2022-22088,train,control,0,2023-01-09 08:15:11.143,,False,,True,False,False,False,False,False,1.0000000000000002,False
+CVE-2022-34727,train,control,0,2022-09-13 19:15:10.547,,True,,True,False,False,False,False,False,0.5999224585322457,True
+CVE-2022-25450,train,control,0,2022-03-18 21:15:08.547,,False,,False,False,False,False,False,False,1.0,False
+CVE-2017-20014,train,control,0,2022-03-28 21:15:08.453,,True,,True,True,False,False,False,False,0.9705844876044176,False
+CVE-2022-28290,train,control,0,2022-04-25 17:15:36.957,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-34421,train,control,0,2023-06-26 20:15:10.307,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-44502,train,control,0,2022-12-16 16:15:24.933,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2021-1023,train,control,0,2021-12-15 19:15:14.097,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2022-30063,train,control,0,2022-05-11 19:15:07.403,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-6723,train,control,0,2023-12-13 11:15:08.040,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-25442,train,control,0,2023-04-07 14:15:07.470,,True,,True,True,False,False,False,False,1.0,False
+CVE-2024-34365,val,control,0,2024-05-14 15:38:46.400,,True,,False,True,False,False,False,False,1.0,False
+CVE-2023-46474,val,control,0,2024-01-11 22:15:45.713,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-35752,val,control,0,2024-05-03 02:15:39.703,,True,,True,True,False,False,False,False,1.0000000000000007,False
+CVE-2024-38191,val,control,0,2024-08-13 18:15:27.977,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-46539,val,control,0,2024-10-08 18:15:30.580,,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2023-49257,val,control,0,2024-01-12 15:15:09.230,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-9868,val,control,0,2024-11-02 02:15:12.803,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-51495,val,control,0,2024-06-14 06:15:10.103,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-11940,val,control,0,2024-12-10 09:15:04.870,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-54938,val,control,0,2024-12-09 19:15:17.137,,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-7172,val,control,0,2024-07-28 23:15:10.117,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-52546,val,control,0,2024-04-08 09:15:08.920,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-41203,val,control,0,2024-05-03 03:15:31.217,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-28937,val,control,0,2024-04-09 17:15:55.393,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-26637,val,control,0,2024-03-18 11:15:10.550,,False,,True,False,True,False,False,False,0.9999999999999998,False
+CVE-2023-52718,val,control,0,2024-12-28 08:15:04.797,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-48538,val,control,0,2024-10-24 16:15:05.210,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-38059,val,control,0,2024-07-09 17:15:37.173,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-28237,val,control,0,2024-03-18 22:15:07.980,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-32820,val,control,0,2024-06-09 13:15:53.390,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-52787,val,control,0,2024-05-21 16:15:17.500,,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-24096,val,control,0,2024-02-27 02:15:06.630,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-43904,val,control,0,2024-08-26 11:15:04.847,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-52569,val,control,0,2024-03-02 22:15:49.163,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2024-30472,val,control,0,2024-06-13 12:15:10.410,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-0946,val,control,0,2024-01-26 21:15:08.600,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-9307,val,control,0,2024-11-06 07:15:04.717,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2024-40477,val,control,0,2024-08-12 13:38:28.727,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-36286,val,control,0,2024-06-21 11:15:10.277,,False,,True,False,True,False,False,False,0.9999999999999998,False
+CVE-2024-27873,val,control,0,2024-07-29 23:15:10.620,,True,,False,False,False,False,False,False,1.0,False
+CVE-2024-43335,val,control,0,2024-08-18 14:15:07.800,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2024-0974,val,control,0,2024-07-12 06:15:01.977,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2024-9050,val,control,0,2024-10-22 13:15:02.410,,True,,True,True,False,True,False,False,0.9765173204582056,False
+CVE-2021-47341,val,control,0,2024-05-21 15:15:20.850,,False,,True,False,True,False,False,False,0.9999999999999998,False
+CVE-2024-9864,val,control,0,2024-10-24 07:15:02.310,,False,,True,True,False,False,False,False,0.9999999999999992,False
+CVE-2024-25214,val,control,0,2024-02-14 15:15:09.167,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-52403,val,control,0,2024-11-16 22:15:05.380,,True,,True,True,False,False,False,False,0.901389409939507,False
+CVE-2024-27825,val,control,0,2024-05-14 15:13:06.050,,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-42783,val,control,0,2024-08-21 18:15:10.453,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2024-53987,val,control,0,2024-12-02 22:15:11.473,,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-24539,val,control,0,2024-03-18 03:15:06.067,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-2338,val,control,0,2024-03-08 20:15:45.960,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-28142,val,control,0,2024-12-12 13:15:09.763,,False,,False,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-5153,val,control,0,2024-06-06 04:15:13.950,,False,,True,True,False,True,False,False,0.9999999999999996,False
+CVE-2024-53985,val,control,0,2024-12-02 22:15:11.197,,False,,False,True,False,False,False,False,1.0,False
+CVE-2023-7194,val,control,0,2024-01-22 20:15:47.833,,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2024-51037,val,control,0,2024-11-15 19:15:07.803,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-52914,val,control,0,2024-11-18 04:15:04.567,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2023-51615,val,control,0,2024-05-03 03:16:23.817,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-35231,val,control,0,2024-05-27 17:15:09.760,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-2302,val,control,0,2024-04-09 19:15:30.990,,False,,True,True,False,True,False,False,0.9999999999999997,False
+CVE-2024-10652,val,control,0,2024-11-01 10:15:04.877,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-28077,val,control,0,2024-08-26 20:15:07.733,,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-3754,val,control,0,2024-06-14 06:15:11.950,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2023-52231,val,control,0,2024-03-28 07:15:52.120,,True,,True,True,False,False,False,False,1.0,False
+CVE-2024-54383,val,control,0,2024-12-18 19:15:11.467,,True,,True,True,False,False,False,False,0.9942895827179968,False
+CVE-2024-35302,val,control,0,2024-05-16 11:15:48.160,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-20323,val,control,0,2024-07-17 17:15:12.607,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-10785,val,control,0,2024-11-21 11:15:22.047,,False,,True,True,False,False,False,False,0.999999999999999,False
+CVE-2024-3828,val,control,0,2024-05-14 15:42:24.080,,False,,True,True,False,True,False,False,0.9999999999999998,False
+CVE-2024-2228,val,control,0,2024-03-22 16:15:09.757,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-22362,val,control,0,2024-01-16 04:15:07.993,,False,,False,False,False,False,False,False,1.0,False
+CVE-2023-43545,val,control,0,2024-06-03 10:15:10.907,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-9006,val,control,0,2024-09-19 23:15:12.570,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-8894,val,control,0,2024-12-04 12:15:20.763,,False,,False,True,False,False,False,False,1.0,False
+CVE-2024-1785,val,control,0,2024-03-20 02:15:08.130,,False,,True,True,False,True,False,False,0.9999999999999996,False
+CVE-2023-52627,val,control,0,2024-03-26 18:15:09.140,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-45838,val,control,0,2024-09-26 18:15:08.170,,True,,True,True,False,False,False,False,0.3145999209747556,True
+CVE-2024-38679,val,control,0,2024-07-20 08:15:06.563,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-30325,val,control,0,2024-04-03 17:15:56.480,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2023-47132,val,control,0,2024-02-08 23:15:09.877,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-44570,val,control,0,2024-09-11 17:15:13.580,,False,,False,False,False,False,False,False,0.9999999999999996,False
+CVE-2024-26064,val,control,0,2024-03-18 18:15:15.197,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-7557,val,control,0,2024-08-12 13:38:43.727,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2024-9090,val,control,0,2024-09-23 00:15:11.297,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2024-35828,val,control,0,2024-05-17 14:15:18.887,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2024-46627,val,control,0,2024-09-26 17:15:04.190,,False,,False,False,False,False,False,False,1.0,False
+CVE-2021-33145,val,control,0,2024-02-23 21:15:09.410,,True,,True,True,True,True,False,False,0.0,True
+CVE-2024-29826,val,control,0,2024-05-31 18:15:11.617,,False,,True,False,False,False,False,False,1.0,False
+CVE-2024-9170,val,control,0,2024-11-26 09:15:06.640,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-54111,val,control,0,2024-12-12 12:15:26.647,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-5264,val,control,0,2024-05-23 09:15:10.170,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-5884,val,control,0,2024-09-13 15:15:16.050,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-43432,val,control,0,2024-11-11 13:15:04.233,,False,,True,False,False,False,False,False,0.9999999999999999,False
+CVE-2024-32569,val,control,0,2024-04-18 10:15:11.283,,True,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-23203,val,control,0,2024-01-23 01:15:10.740,,True,,False,False,False,False,False,False,0.9251106248692247,False
+CVE-2024-29046,val,control,0,2024-04-09 17:15:57.847,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-3097,val,control,0,2024-04-09 19:15:39.553,,False,,True,True,False,True,False,False,0.9999999999999992,False
+CVE-2023-49198,val,control,0,2024-08-21 10:15:04.903,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-0987,val,control,0,2024-01-29 00:15:08.143,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-37257,val,control,0,2024-07-22 09:15:05.627,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2023-49950,val,control,0,2024-02-03 09:15:11.193,,False,,False,False,False,False,False,False,0.9999999999999992,False
+CVE-2024-50948,val,control,0,2024-12-03 19:15:10.580,,True,,False,False,False,False,False,False,0.10895503412258792,True
+CVE-2024-30185,val,control,0,2024-03-27 12:15:13.710,,True,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-3318,val,control,0,2024-05-15 16:15:10.963,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-55864,val,control,0,2024-12-17 05:15:09.937,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-48290,val,control,0,2024-11-07 18:15:17.580,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2024-35717,val,control,0,2024-06-10 08:15:48.723,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-36419,val,control,0,2024-06-10 22:15:11.603,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2023-37351,val,control,0,2024-05-03 02:15:47.300,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2024-8032,test,control,0,2025-05-15 20:15:57.423,,False,,False,False,False,False,False,False,1.0,False
+CVE-2025-31025,test,control,0,2025-06-06 13:15:39.707,,True,,True,True,False,False,False,False,0.9944416015128182,False
+CVE-2025-55245,test,control,0,2025-09-09 17:16:07.370,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-22408,test,control,0,2025-08-26 23:15:34.180,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2025-54421,test,control,0,2025-08-18 16:15:29.540,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-8187,test,control,0,2025-07-26 12:15:29.997,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-24291,test,control,0,2025-06-19 00:15:22.437,,False,,True,False,False,False,False,False,1.0,False
+CVE-2025-12211,test,control,0,2025-10-27 04:15:48.783,,True,,True,True,False,False,False,False,0.9495129242230483,False
+CVE-2023-6541,test,control,0,2025-05-15 20:15:29.060,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2025-20285,test,control,0,2025-07-16 17:15:30.197,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-47124,test,control,0,2025-07-08 23:15:24.953,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-8763,test,control,0,2025-08-09 18:15:26.380,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-54538,test,control,0,2025-07-28 17:15:34.103,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-46911,test,control,0,2025-06-10 23:15:34.127,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-5486,test,control,0,2025-06-06 07:15:28.347,,False,,True,True,False,False,False,False,0.9999999999999993,False
+CVE-2025-23541,test,control,0,2025-01-23 16:15:37.737,,True,,True,True,False,False,False,False,0.9976928512045966,False
+CVE-2025-53156,test,control,0,2025-08-12 18:15:40.410,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-2262,test,control,0,2025-03-18 07:15:33.907,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-8758,test,control,0,2025-08-09 16:15:26.263,,False,,True,True,False,False,False,False,0.9999999999999991,False
+CVE-2025-5973,test,control,0,2025-06-10 19:15:35.727,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-3301,test,control,0,2025-04-29 14:15:32.643,,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2024-8952,test,control,0,2025-03-20 10:15:44.720,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-47986,test,control,0,2025-07-08 17:15:39.950,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-57922,test,control,0,2025-01-19 12:15:26.337,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-49715,test,control,0,2025-06-20 01:15:38.707,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-4767,test,control,0,2025-05-16 10:15:18.853,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-23278,test,control,0,2025-08-02 22:15:44.657,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-22553,test,control,0,2025-01-21 14:15:10.453,,True,,True,True,False,False,False,False,1.0,False
+CVE-2025-3713,test,control,0,2025-05-09 04:16:12.327,,True,,True,True,False,False,False,False,0.818527278190288,False
+CVE-2025-2320,test,control,0,2025-03-14 22:15:11.747,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-46582,test,control,0,2025-10-27 09:15:37.793,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-0145,test,control,0,2025-01-30 20:15:34.547,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-49670,test,control,0,2025-07-08 17:15:50.690,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-11067,test,control,0,2025-09-27 16:15:31.410,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-4345,test,control,0,2025-05-06 10:15:16.460,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-13187,test,control,0,2025-01-08 17:15:15.410,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-12100,test,control,0,2025-10-23 21:15:41.060,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-12045,test,control,0,2025-01-08 08:15:24.683,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2022-49582,test,control,0,2025-02-26 07:01:33.807,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-54463,test,control,0,2025-08-11 19:15:30.080,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-43115,test,control,0,2025-09-03 09:15:34.047,,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-54925,test,control,0,2025-08-20 14:15:46.620,,False,,True,True,False,False,False,False,1.0,False
+CVE-2023-53037,test,control,0,2025-05-02 16:15:22.827,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2023-38327,test,control,0,2025-07-11 15:15:23.733,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2025-25283,test,control,0,2025-02-12 19:15:21.863,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-54720,test,control,0,2025-08-28 13:16:08.050,,True,,True,True,False,False,False,False,0.994273702278746,False
+CVE-2025-2627,test,control,0,2025-03-22 21:15:36.997,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-24779,test,control,0,2025-07-16 12:15:23.660,,True,,True,True,False,False,False,False,1.0,False
+CVE-2025-24721,test,control,0,2025-01-24 18:15:45.667,,True,,True,True,False,False,False,False,0.9951296099255104,False
+CVE-2025-10581,test,control,0,2025-10-15 15:16:03.147,,False,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-29917,test,control,0,2025-04-10 21:15:48.880,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-7703,test,control,0,2025-07-16 09:15:24.157,,False,,False,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-30327,test,control,0,2025-06-10 19:15:29.600,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-53528,test,control,0,2025-07-21 21:15:25.883,,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-56162,test,control,0,2025-10-02 16:15:35.047,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-0185,test,control,0,2025-03-20 10:15:51.293,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-22336,test,control,0,2025-01-07 11:15:17.313,,True,,True,True,False,False,False,False,0.8618521695936701,False
+CVE-2025-1441,test,control,0,2025-02-19 05:15:12.050,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2023-53294,test,control,0,2025-09-16 08:15:38.683,,False,,False,False,False,False,False,False,1.0000000000000004,False
+CVE-2025-38654,test,control,0,2025-08-22 16:15:40.357,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2025-1051,test,control,0,2025-06-02 19:15:25.740,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2023-53191,test,control,0,2025-09-15 14:15:41.400,,False,,False,False,False,False,False,False,1.0,False
+CVE-2024-56056,test,control,0,2025-01-07 16:15:37.140,,True,,True,True,False,False,False,False,1.0,False
+CVE-2025-7831,test,control,0,2025-07-19 15:15:22.993,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2025-31256,test,control,0,2025-05-12 22:15:25.363,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2012-10056,test,control,0,2025-08-13 21:15:29.997,,False,,False,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-60163,test,control,0,2025-09-26 09:15:45.823,,True,,True,True,False,False,False,False,0.9942980645711595,False
+CVE-2025-32220,test,control,0,2025-04-04 16:15:31.357,,True,,True,True,False,False,False,False,0.9946112956057933,False
+CVE-2025-8071,test,control,0,2025-07-24 10:15:29.610,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-47732,test,control,0,2025-05-08 23:15:52.940,,True,,True,True,False,False,False,False,0.14026967936302415,True
+CVE-2025-3115,test,control,0,2025-04-09 18:15:50.813,,False,,False,False,False,False,False,False,0.9999999999999999,False
+CVE-2025-24012,test,control,0,2025-01-21 16:15:14.923,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-3369,test,control,0,2025-04-07 14:15:28.843,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-0116,test,control,0,2025-03-12 19:15:37.727,,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-5947,test,control,0,2025-08-01 04:16:21.693,,False,,True,True,False,False,False,False,1.0000000000000002,False
+CVE-2024-57767,test,control,0,2025-01-15 00:15:34.543,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2025-56219,test,control,0,2025-10-20 13:15:44.703,,False,,False,False,False,False,False,False,0.9999999999999997,False
+CVE-2025-49254,test,control,0,2025-06-17 15:15:46.973,,True,,True,True,False,False,False,False,0.9962865545614751,False
+CVE-2025-53564,test,control,0,2025-08-20 08:15:42.880,,True,,True,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-57760,test,control,0,2025-08-25 17:15:30.140,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-11555,test,control,0,2025-10-09 21:15:34.753,,False,,True,True,False,False,False,False,0.9999999999999997,False
+CVE-2025-23491,test,control,0,2025-02-03 15:15:20.640,,True,,True,True,False,False,False,False,0.9955749401273797,False
+CVE-2025-26967,test,control,0,2025-03-03 14:15:56.927,,True,,True,True,False,False,False,False,0.9945703306246191,False
+CVE-2025-21952,test,control,0,2025-04-01 16:15:26.413,,False,,False,False,False,False,False,False,1.0,False
+CVE-2022-49759,test,control,0,2025-03-27 17:15:41.163,,False,,False,False,False,False,False,False,0.9999999999999998,False
+CVE-2025-58457,test,control,0,2025-09-24 10:15:28.020,,False,,False,True,False,False,False,False,0.9999999999999999,False
+CVE-2025-23570,test,control,0,2025-03-03 14:15:42.437,,True,,True,True,False,False,False,False,0.9944830213697323,False
+CVE-2023-53231,test,control,0,2025-09-15 15:15:50.063,,False,,False,False,False,False,False,False,1.0000000000000007,False
+CVE-2025-9592,test,control,0,2025-08-28 22:15:33.727,,False,,True,True,False,False,False,False,0.9999999999999996,False
+CVE-2025-57727,test,control,0,2025-08-20 10:15:30.043,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-62947,test,control,0,2025-10-27 02:15:55.013,,True,,True,True,True,False,False,False,1.0,False
+CVE-2025-12227,test,control,0,2025-10-27 06:15:38.000,,True,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2022-50451,test,control,0,2025-10-01 12:15:38.050,,False,,False,False,False,False,False,False,1.0000000000000002,False
+CVE-2025-12205,test,control,0,2025-10-27 03:15:49.560,,True,,True,True,False,False,False,False,0.7877254658506135,True
+CVE-2025-7939,test,control,0,2025-07-21 21:15:27.380,,False,,True,True,False,False,False,False,1.0000000000000004,False
+CVE-2025-47865,test,control,0,2025-06-17 18:15:26.403,,False,,True,True,False,False,False,False,1.0,False
+CVE-2025-27525,test,control,0,2025-05-15 07:15:50.783,,False,,True,True,False,False,False,False,1.0,False
+CVE-2024-13904,test,control,0,2025-03-07 09:15:15.817,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-8953,test,control,0,2025-08-14 09:15:27.697,,False,,True,True,False,False,False,False,0.9999999999999998,False
+CVE-2025-51489,test,control,0,2025-08-19 15:15:28.753,,True,,False,False,False,False,False,False,0.21304260244311152,True

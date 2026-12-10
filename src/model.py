@@ -3,10 +3,11 @@
   python src/model.py                    fit every candidate, print the val table, save the chosen models
   python src/model.py --test             ONE-TIME held-out check on 2025 (refuses to rerun without --again)
   python src/model.py --cve CVE-2024-…   score CVEs: probability, rank vs 2024, reasons, nearest neighbors
+                                         (add --html to also save reports/cves/<CVE>.html)
 
 Inputs: data.nosync/processed/{train,val,test}.parquet (label.py) + text_knn.parquet (text_features.py).
-Outputs: reports/val_results.csv, reports/figures/val_recall_curve.png, data.nosync/models/model.joblib,
-         data.nosync/processed/val_scores.parquet; with --test, reports/test_results.csv + two test figures.
+Outputs: reports/val_results.csv, reports/figures/val_{recall,pr}_curve.png, data.nosync/models/model.joblib,
+         data.nosync/processed/val_scores.parquet; with --test, reports/test_results.csv + three test figures.
 """
 import argparse
 
@@ -20,7 +21,7 @@ import pandas as pd
 from build_dataset import PROCESSED, ROOT, at_publication
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import average_precision_score
+from sklearn.metrics import average_precision_score, precision_recall_curve
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from label import SPLITS
@@ -214,6 +215,29 @@ def plot_recall_curve(y: pd.Series, scores: dict[str, pd.Series], names: list[st
     plt.close(fig)
 
 
+def plot_pr_curve(y: pd.Series, scores: dict[str, pd.Series], names: list[str], title: str, path) -> None:
+    """Precision vs. recall. Drawn as steps, because PR-AUC (average precision) is the area under the steps.
+
+    scikit-learn adds a (recall 0, precision 1) end point that no threshold reaches; the first real
+    threshold's precision is carried to recall 0 instead, which is what the steps of PR-AUC do. Log
+    precision axis: at a 0.4% base rate most of the differences would be squeezed flat on a linear one.
+    """
+    fig, ax = plt.subplots(figsize=(6.5, 4.5))
+    for name in names:
+        p, r, _ = precision_recall_curve(y, np.asarray(scores[name], dtype=float))
+        ap = average_precision_score(y, scores[name])
+        p[-1] = p[-2]
+        ax.plot(r, p, drawstyle="steps-post", lw=1.2, label=f"{name} (PR-AUC {ap:.3f})")
+    ax.axhline(np.mean(y), ls=":", c="gray", label=f"base rate ({np.mean(y):.4f})")
+    ax.set(xlabel="recall (share of exploited CVEs caught)", ylabel="precision (share flagged that are exploited)",
+           title=title, xlim=(0, 1), ylim=(0.002, 1), yscale="log")
+    ax.grid(alpha=0.3)
+    ax.legend(fontsize=8, loc="upper right")
+    fig.tight_layout()
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+
+
 def save(data, X, table, scores, best) -> str:
     """Write the val table, val scores, the recall figure, and the chosen models."""
     (REPORTS / "figures").mkdir(parents=True, exist_ok=True)
@@ -242,6 +266,8 @@ def save(data, X, table, scores, best) -> str:
                       ["random", "rule_A (CVSS >= 9)", "cna_prior", "knn_score", lr_name, hgb_name],
                       "Val (2024): who catches the exploited CVEs first?",
                       REPORTS / "figures" / "val_recall_curve.png")
+    plot_pr_curve(data["val"].y, scores, ["rule_A (CVSS >= 9)", "cna_prior", "knn_score", lr_name, hgb_name],
+                  "Val (2024): precision-recall", REPORTS / "figures" / "val_pr_curve.png")
     return chosen
 
 
@@ -321,6 +347,9 @@ def test_report(data: dict[str, pd.DataFrame], split: str = "test") -> pd.DataFr
                        bundle["names"]["logreg"], bundle["names"]["hgb"]],
                       f"{split.capitalize()}: who catches the exploited CVEs first?",
                       REPORTS / "figures" / f"{split}_recall_curve.png")
+    plot_pr_curve(df.y, scores, ["rule_A (CVSS >= 9)", "cna_prior", "knn_score",
+                                 bundle["names"]["logreg"], bundle["names"]["hgb"]],
+                  f"{split.capitalize()}: precision-recall", REPORTS / "figures" / f"{split}_pr_curve.png")
     plot_calibration(df.y, scores[chosen], f"{split.capitalize()}: calibration of {chosen}",
                      REPORTS / "figures" / f"{split}_calibration.png")
     return table
@@ -328,39 +357,111 @@ def test_report(data: dict[str, pd.DataFrame], split: str = "test") -> pd.DataFr
 
 # ---------------------------------------------------------------- score individual CVEs
 
-def explain_cves(data: dict[str, pd.DataFrame], cve_ids: list[str], n_reasons: int = 4) -> None:
-    """Probability from the chosen model, rank against 2024, logistic-regression reasons, then the k-NN neighbors."""
-    from text_features import explain as explain_neighbors
+FEATURE_MEANING = {
+    "says_exploited": "description says it's being exploited",
+    "knn_score":      "share of similar earlier CVEs already in KEV",
+    "knn_any_yes":    "at least one similar earlier CVE in KEV",
+    "knn_yes_sim":    "similarity of the closest KEV look-alike",
+    "knn_top_sim":    "similarity of the closest look-alike",
+    "n_neighbors":    "look-alikes that voted",
+    "desc_words":     "description length (words)",
+    "cvss_score":     "CNA's CVSS score (-1 = none)",
+    "cvss_missing":   "CNA gave no CVSS",
+}
 
+
+def feature_text(col: str, value: float) -> tuple[str, str]:
+    """Plain-English name and display value for one model column."""
+    if col == "desc_words":
+        return FEATURE_MEANING[col], f"{np.expm1(value):.0f}"
+    if col in FEATURE_MEANING:
+        return FEATURE_MEANING[col], f"{value:.3g}"
+    for prefix in CVSS_METRICS + list(TOP_N):                # one-hot columns: "<prefix>_<category>"
+        if col.startswith(prefix + "_"):
+            return f"{prefix.removeprefix('cvss_').replace('_', ' ')} = {col[len(prefix) + 1:]}", \
+                   "yes" if value else "no"
+    return "", f"{value:.3g}"
+
+
+def explain_cves(data: dict[str, pd.DataFrame], cve_ids: list[str], n_reasons: int = 4,
+                 html: bool = False) -> None:
+    """Probability from the chosen model, rank against 2024, logistic-regression reasons, then the k-NN neighbors."""
+    from rich import box
+    from rich.console import Console, Group
+    from rich.markup import escape
+    from rich.panel import Panel
+    from rich.table import Table
+    from text_features import load_neighbors, neighbor_table, save_html
+
+    console = Console(highlight=False)
     bundle = load_bundle()
     chosen_model = bundle["models"][bundle["chosen"]]
     lr = bundle["models"]["logreg"]
     scaler, logit = lr[0], lr[-1]
     val_p = np.sort(pd.read_parquet(PROCESSED / "val_scores.parquet")[f"p_{bundle['chosen']}"].to_numpy())
+    base = data["val"].y.mean()
     every = pd.concat(data.values()).set_index("cve_id")
+    cve_ids = [c.upper() for c in cve_ids]
+    neighbors = load_neighbors(cve_ids)
 
-    for cve_id in (c.upper() for c in cve_ids):
+    for cve_id in cve_ids:
         if cve_id not in every.index:
-            print(f"{cve_id}: not in train/val/test (published outside 2021-11-03..2025, or not labelable yet)\n")
+            console.print(f"[yellow]{cve_id}[/]: not in train/val/test "
+                          "(published outside 2021-11-03..2025, or not labelable yet)\n")
             continue
         row = every.loc[[cve_id]]
+        split = row.split.iloc[0]
         x = bundle_X(row.reset_index(), bundle)
         p = chosen_model.predict_proba(x)[0, 1]
         n_higher = len(val_p) - np.searchsorted(val_p, p, side="right")   # 2024 CVEs that scored higher
-        label = "hidden (test)" if row.split.iloc[0] == "test" else int(row.y.iloc[0])
+        top = 100 * (n_higher + 1) / len(val_p)
+        label = "[dim]hidden (test)[/]" if split == "test" else ("[bold red]1 (in KEV)[/]" if row.y.iloc[0] else "0")
 
         # each feature's push on the log-odds = weight × (value − train mean) / train std
         contrib = pd.Series(logit.coef_[0] * scaler.transform(x)[0], index=x.columns)
         contrib = contrib[contrib.abs() > 1e-9].sort_values(key=abs, ascending=False)[:n_reasons]
 
-        print(f"{cve_id}  [{row.split.iloc[0]}]  y {label}")
-        print(f"  P(exploited within 365 d) = {p:.2%}  ({bundle['names'][bundle['chosen']]}; base rate ≈ 0.4%)")
-        print(f"  rank: {n_higher:,} of {len(val_p):,} CVEs from 2024 scored higher (top {100 * (n_higher + 1) / len(val_p):.2g}%)")
-        print("  biggest pushes (logistic regression, log-odds):")
+        # score block
+        color = "red" if top <= 1 else "yellow" if top <= 5 else "cyan" if top <= 10 else "green"
+        budget = next((f"inside the top-{b:.0%} review budget" for b in BUDGETS if top <= 100 * b),
+                      "outside the 10% budget")
+        bar = "█" * round(30 * p) + "[dim]" + "·" * (30 - round(30 * p)) + "[/]"
+        summary = Table.grid(padding=(0, 2))
+        summary.add_column(style="bold", no_wrap=True)
+        summary.add_column()
+        summary.add_row("P(exploited within 365 d)", f"[bold {color}]{p:6.2%}[/]  {bar}")
+        summary.add_row("rank vs 2024 (val)", f"[{color}]top {top:.2g}%[/]: {n_higher:,} of {len(val_p):,} "
+                                              f"scored higher, {budget}")
+        summary.add_row("vs base rate", f"{p / base:,.0f}× the 2024 rate of {base:.2%}")
+        summary.add_row("model", bundle["names"][bundle["chosen"]])
+
+        # reasons block
+        why = Table(box=box.SIMPLE_HEAD, show_edge=False, pad_edge=False, header_style="bold")
+        why.add_column("", no_wrap=True)
+        why.add_column("feature", no_wrap=True)
+        why.add_column("meaning", style="dim")
+        why.add_column("value", justify="right", no_wrap=True)
+        why.add_column("log-odds", justify="right", no_wrap=True)
+        why.add_column("odds", justify="right", no_wrap=True)
         for feat, c in contrib.items():
-            print(f"    {'+' if c > 0 else '-'} {feat:<40} {c:+.2f}   (value {x[feat].iloc[0]:.3g})")
-        print()
-        explain_neighbors([cve_id])
+            meaning, value = feature_text(feat, x[feat].iloc[0])
+            tone = "red" if c > 0 else "green"
+            why.add_row(f"[{tone}]{'▲' if c > 0 else '▼'}[/]", feat, meaning, value,
+                        f"[{tone}]{c:+.2f}[/]", f"×{np.exp(c):,.0f}" if c > np.log(10) else f"×{np.exp(c):.2g}")
+
+        parts = [summary, "", "[bold]Why[/] [dim](biggest pushes in the logistic regression)[/]", why]
+        if cve_id in neighbors:
+            q = neighbors[cve_id]["knn"]
+            parts += ["", f"[bold]Nearest earlier CVEs[/] [dim](knn_score {q.knn_score:.3f}; "
+                          "a YES vote = already in KEV when this CVE was published)[/]",
+                      neighbor_table(neighbors[cve_id]["neighbors"])]
+        title = (f"[bold]{cve_id}[/]  \\[{split}]  published {row.published.iloc[0]:%Y-%m-%d}  y {label}")
+        panel = Panel(Group(f"[dim]{escape(row.description.iloc[0])}[/]", "", *parts),
+                      title=title, title_align="left", border_style=color)
+        console.print(panel)
+        if html:
+            console.print(f"[dim]saved {save_html(panel, cve_id).relative_to(ROOT)}[/]", soft_wrap=True)
+        console.print()
 
 
 def main() -> None:
@@ -368,11 +469,12 @@ def main() -> None:
     parser.add_argument("--test", action="store_true", help="one-time held-out evaluation on 2025")
     parser.add_argument("--again", action="store_true", help="allow --test to run even if test results exist")
     parser.add_argument("--cve", nargs="+", metavar="CVE_ID", help="score and explain these CVEs")
+    parser.add_argument("--html", action="store_true", help="with --cve: also save reports/cves/<CVE>.html")
     args = parser.parse_args()
 
     data = load()
     if args.cve:
-        explain_cves(data, args.cve)
+        explain_cves(data, args.cve, html=args.html)
         return
 
     if args.test:
@@ -384,7 +486,7 @@ def main() -> None:
         y = data["test"].y
         print(f"test: {len(y):,} CVEs, {int(y.sum())} exploited ({y.mean():.2%})   models trained on train only")
         print(table.round(3).to_string())
-        print(f"\nsaved: {out}, {REPORTS / 'figures/test_recall_curve.png'}, {REPORTS / 'figures/test_calibration.png'}")
+        print(f"\nsaved: {out}, {REPORTS / 'figures'}/test_recall_curve.png, test_pr_curve.png, test_calibration.png")
         return
 
     X = build_X(data)
@@ -396,7 +498,7 @@ def main() -> None:
     print(f"\nchosen: {best[chosen][0]['model']} (val PR-AUC {best[chosen][0]['pr_auc']:.3f})")
     print(f"largest weights, {best['logreg'][0]['model']}:")
     print(top_weights(best["logreg"][1], X["train"].columns).round(2).to_string())
-    print(f"\nsaved: {REPORTS / 'val_results.csv'}, {REPORTS / 'figures/val_recall_curve.png'}, "
+    print(f"\nsaved: {REPORTS / 'val_results.csv'}, {REPORTS / 'figures'}/val_recall_curve.png, val_pr_curve.png, "
           f"{PROCESSED / 'val_scores.parquet'}, {MODELS / 'model.joblib'}")
 
 

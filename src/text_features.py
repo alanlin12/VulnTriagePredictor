@@ -25,6 +25,7 @@ Leakage rules:
 """
 import argparse
 import re
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -32,7 +33,7 @@ import scipy.sparse as sp
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics import average_precision_score
 
-from build_dataset import PROCESSED
+from build_dataset import PROCESSED, ROOT
 
 SPLIT_NAMES = ("train", "val", "test")
 
@@ -154,29 +155,82 @@ def run(k: int = 10, min_sim: float = 0.0, exclude_same_day: bool = False) -> pd
     return table
 
 
-def explain(cve_ids: list[str], width: int = 70) -> None:
-    """Print each CVE's score and the neighbors that voted, read from text_knn.parquet (no recompute)."""
+def load_neighbors(cve_ids: list[str]) -> dict[str, dict]:
+    """Each CVE's row from text_knn.parquet plus its neighbors' dates and descriptions (no recompute)."""
     knn = pd.read_parquet(PROCESSED / "text_knn.parquet").set_index("cve_id")
     info = pd.concat([pd.read_parquet(PROCESSED / f"{name}.parquet",
                                       columns=["cve_id", "published", "description", "kev_date", "y"])
                       for name in SPLIT_NAMES]).set_index("cve_id")
+    out = {}
+    for cve_id in cve_ids:
+        if cve_id in knn.index:
+            q = knn.loc[cve_id]
+            nbrs = pd.DataFrame({"sim": q.neighbor_sims, "vote": q.neighbor_votes},
+                                index=pd.Index(q.neighbors, name="cve_id"))
+            out[cve_id] = {"knn": q, "me": info.loc[cve_id],
+                           "neighbors": nbrs.join(info[["published", "kev_date", "description"]])}
+    return out
 
-    for cve_id in (c.upper() for c in cve_ids):
-        if cve_id not in knn.index:
-            print(f"{cve_id}: not in text_knn.parquet (outside train/val/test, or not labelable yet)\n")
+
+def neighbor_table(nbrs: pd.DataFrame):
+    """Rich table of the voters: YES rows in red; a KEV date in gray means it was listed too late to vote."""
+    from rich import box
+    from rich.markup import escape
+    from rich.table import Table
+
+    t = Table(box=box.SIMPLE_HEAD, show_edge=False, expand=True, pad_edge=False, header_style="bold")
+    t.add_column("sim", justify="right", no_wrap=True)
+    t.add_column("vote", no_wrap=True)
+    t.add_column("neighbor", no_wrap=True)
+    t.add_column("published", no_wrap=True)
+    t.add_column("in KEV", no_wrap=True)
+    t.add_column("description", no_wrap=True, overflow="ellipsis", ratio=1)
+    for cve_id, n in nbrs.iterrows():
+        kev = "" if pd.isna(n.kev_date) else f"{n.kev_date:%Y-%m-%d}"
+        t.add_row(f"{n.sim:.3f}", "[bold red]YES[/]" if n.vote else "[dim]-[/]",
+                  f"[bold]{cve_id}[/]" if n.vote else cve_id, f"{n.published:%Y-%m-%d}",
+                  kev if n.vote else f"[dim]{kev}[/]", f"[dim]{escape(' '.join(n.description.split()))}[/]")
+    return t
+
+
+HTML_DIR = ROOT / "reports" / "cves"
+
+
+def save_html(renderable, cve_id: str, width: int = 110) -> Path:
+    """Render one CVE's panel to reports/cves/<CVE>.html (fixed width, colors kept) and return the path."""
+    import io
+    from rich.console import Console
+
+    HTML_DIR.mkdir(parents=True, exist_ok=True)
+    rec = Console(record=True, width=width, file=io.StringIO(), highlight=False)
+    rec.print(renderable)
+    path = HTML_DIR / f"{cve_id}.html"
+    rec.save_html(str(path))
+    return path
+
+
+def explain(cve_ids: list[str], html: bool = False) -> None:
+    """Print each CVE's score and the neighbors that voted, read from text_knn.parquet (no recompute)."""
+    from rich.console import Console, Group
+    from rich.markup import escape
+    from rich.panel import Panel
+
+    console = Console(highlight=False)
+    cve_ids = [c.upper() for c in cve_ids]
+    found = load_neighbors(cve_ids)
+    for cve_id in cve_ids:
+        if cve_id not in found:
+            console.print(f"[yellow]{cve_id}[/]: not in text_knn.parquet (outside train/val/test, or not labelable yet)\n")
             continue
-        q, me = knn.loc[cve_id], info.loc[cve_id]
+        q, me = found[cve_id]["knn"], found[cve_id]["me"]
         label = "hidden (test)" if q.split == "test" else int(me.y)       # don't peek at test labels
-        print(f"{cve_id}  [{q.split}]  published {me.published:%Y-%m-%d}  "
-              f"knn_score {q.knn_score:.3f}  neighbors {q.n_neighbors}  y {label}")
-        print(f"  {me.description[:2 * width]}")
-        print(f"  {'sim':>5}  {'vote':<4}  {'neighbor':<16}  {'published':<10}  {'in KEV':<10}  description")
-        for nbr, sim, vote in zip(q.neighbors, q.neighbor_sims, q.neighbor_votes):
-            n = info.loc[nbr]
-            kev = "" if pd.isna(n.kev_date) else f"{n.kev_date:%Y-%m-%d}"
-            print(f"  {sim:>5.3f}  {'YES' if vote else '-':<4}  {nbr:<16}  {n.published:%Y-%m-%d}  "
-                  f"{kev:<10}  {n.description[:width]}")
-        print()
+        head = (f"knn_score [bold]{q.knn_score:.3f}[/]   neighbors {q.n_neighbors}   "
+                f"published {me.published:%Y-%m-%d}   y {label}")
+        panel = Panel(Group(head, f"[dim]{escape(me.description)}[/]", "", neighbor_table(found[cve_id]["neighbors"])),
+                      title=f"[bold]{cve_id}[/]  \\[{q.split}]", title_align="left")
+        console.print(panel)
+        if html:
+            console.print(f"[dim]saved {save_html(panel, cve_id).relative_to(ROOT)}[/]\n", soft_wrap=True)
 
 
 def main() -> None:
@@ -189,9 +243,10 @@ def main() -> None:
                         help="neighbors must be published on an earlier day, not just earlier")
     parser.add_argument("--explain", nargs="+", metavar="CVE_ID",
                         help="print these CVEs' neighbors from the saved file instead of rebuilding it")
+    parser.add_argument("--html", action="store_true", help="with --explain: also save reports/cves/<CVE>.html")
     args = parser.parse_args()
     if args.explain:
-        explain(args.explain)
+        explain(args.explain, html=args.html)
     else:
         run(args.k, args.min_sim, args.exclude_same_day)
 

@@ -1,0 +1,5 @@
+split,model,late_cvss_blanked,late_cwe_blanked,exploited_changed,pr_auc_today,pr_auc_first_fields,change_lo,change_hi,R@5%_today,R@5%_first_fields
+val,logreg C=0.003,6,16,10,0.1572,0.157,-0.0035,0.0029,0.6242,0.6174
+val,hgb leaves=7 trees=100,6,16,10,0.1691,0.1671,-0.0046,0.0,0.6913,0.6779
+test,logreg C=0.003,5,1,4,0.1398,0.1406,-0.0005,0.0034,0.5488,0.5488
+test,hgb leaves=7 trees=100,5,1,4,0.1378,0.139,0.0,0.0048,0.5427,0.5427

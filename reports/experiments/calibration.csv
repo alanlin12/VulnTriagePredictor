@@ -1,0 +1,10 @@
+split,scores,brier,pr_auc,mean_p,base_rate,expected_all,observed_all,expected_top10%,observed_top10%,expected_rest,observed_rest
+val,"logreg C=0.003, class_weight=none",0.0034,0.1572,0.0044,0.0037,177.4021,149,84.6861,107,92.716,42
+val,"logreg C=0.003, class_weight=balanced",0.1182,0.1113,0.2239,0.0037,8943.6564,149,3205.3865,104,5738.2699,45
+test,constant: train base rate,0.004,0.004,0.0048,0.004,197.2261,164,19.7217,15,177.5044,149
+test,logreg C=0.003: raw,0.0037,0.1398,0.0045,0.004,185.2547,164,95.6156,118,89.6391,46
+test,"logreg C=0.003: Platt, fit on val",0.0038,0.1398,0.0039,0.004,160.1802,164,110.6932,118,49.487,46
+test,"logreg C=0.003: isotonic, fit on val",0.0037,0.124,0.0038,0.004,158.4473,164,124.4773,119,33.97,45
+test,hgb leaves=7 trees=100: raw,0.0037,0.1378,0.0045,0.004,186.9629,164,103.5223,113,83.4406,51
+test,"hgb leaves=7 trees=100: Platt, fit on val",0.0037,0.1378,0.0039,0.004,160.4431,164,120.6372,113,39.8059,51
+test,"hgb leaves=7 trees=100: isotonic, fit on val",0.0038,0.118,0.004,0.004,163.2339,164,126.0183,111,37.2155,53

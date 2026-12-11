@@ -1,0 +1,31 @@
+variant,train_cves,train_exploited,exploited_labeled_after_cutoff,model,val_pr_auc,val_R@1%,val_R@5%,val_R@10%
+final labels (reported),57184,273,16,cna_prior,0.0256,0.1007,0.349,0.6443
+final labels (reported),57184,273,16,logreg C=0.001,0.1548,0.3289,0.6107,0.7181
+final labels (reported),57184,273,16,logreg C=0.003,0.1572,0.3624,0.6242,0.7181
+final labels (reported),57184,273,16,logreg C=0.01,0.1526,0.3624,0.6107,0.698
+final labels (reported),57184,273,16,logreg C=0.1,0.125,0.2953,0.5369,0.6376
+final labels (reported),57184,273,16,logreg C=1.0,0.1165,0.2953,0.5302,0.6242
+final labels (reported),57184,273,16,hgb leaves=7 trees=100,0.1691,0.3356,0.6913,0.745
+final labels (reported),57184,273,16,hgb leaves=7 trees=300,0.1591,0.3356,0.698,0.7383
+final labels (reported),57184,273,16,hgb leaves=31 trees=100,0.1525,0.3289,0.6644,0.7383
+final labels (reported),57184,273,16,hgb leaves=31 trees=300,0.1452,0.3356,0.6309,0.7584
+labels as known on 2024-01-01,57184,257,0,cna_prior,0.0271,0.1208,0.3557,0.6443
+labels as known on 2024-01-01,57184,257,0,logreg C=0.001,0.1571,0.3423,0.604,0.7114
+labels as known on 2024-01-01,57184,257,0,logreg C=0.003,0.1577,0.349,0.6107,0.7181
+labels as known on 2024-01-01,57184,257,0,logreg C=0.01,0.1503,0.3423,0.604,0.6913
+labels as known on 2024-01-01,57184,257,0,logreg C=0.1,0.117,0.2886,0.5168,0.6242
+labels as known on 2024-01-01,57184,257,0,logreg C=1.0,0.1093,0.2685,0.5101,0.6174
+labels as known on 2024-01-01,57184,257,0,hgb leaves=7 trees=100,0.155,0.3221,0.6711,0.745
+labels as known on 2024-01-01,57184,257,0,hgb leaves=7 trees=300,0.1346,0.349,0.6779,0.7181
+labels as known on 2024-01-01,57184,257,0,hgb leaves=31 trees=100,0.1448,0.3356,0.6309,0.7181
+labels as known on 2024-01-01,57184,257,0,hgb leaves=31 trees=300,0.1445,0.349,0.6174,0.7315
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,cna_prior,0.0198,0.1007,0.3423,0.5436
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,logreg C=0.001,0.1519,0.3221,0.5369,0.651
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,logreg C=0.003,0.1451,0.3423,0.5638,0.6711
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,logreg C=0.01,0.1358,0.3087,0.5638,0.6376
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,logreg C=0.1,0.1067,0.2148,0.4497,0.5436
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,logreg C=1.0,0.0941,0.2013,0.396,0.4966
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,hgb leaves=7 trees=100,0.1185,0.2416,0.6376,0.7383
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,hgb leaves=7 trees=300,0.113,0.2349,0.557,0.6711
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,hgb leaves=31 trees=100,0.0964,0.1812,0.557,0.6846
+only CVEs whose 365 days ended by 2024-01-01,28391,128,0,hgb leaves=31 trees=300,0.0749,0.1611,0.4362,0.6174

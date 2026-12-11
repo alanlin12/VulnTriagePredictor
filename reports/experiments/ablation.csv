@@ -15,6 +15,10 @@ without desc_words,logreg,97,0.1596,0.3624,0.6174,0.7517
 without desc_words,hgb,97,0.1797,0.3826,0.6779,0.745
 only text k-NN + says_exploited,logreg,6,0.1383,0.3154,0.5369,0.557
 only text k-NN + says_exploited,hgb,6,0.1379,0.3087,0.5369,0.5503
+"only text (k-NN, says_exploited, desc_words)",logreg,7,0.1386,0.3154,0.5436,0.557
+"only text (k-NN, says_exploited, desc_words)",hgb,7,0.1376,0.3221,0.5503,0.5906
+"only structured fields (CVSS, CNA, CWE)",logreg,91,0.0201,0.0872,0.3087,0.5973
+"only structured fields (CVSS, CNA, CWE)",hgb,91,0.0363,0.1879,0.4564,0.6309
 cluster rates instead of k-NN,logreg,96,0.0985,0.2081,0.443,0.5973
 cluster rates instead of k-NN,hgb,96,0.1001,0.1745,0.4966,0.6174
 k-NN + cluster rates,logreg,101,0.1597,0.3624,0.6242,0.745

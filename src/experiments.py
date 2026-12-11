@@ -1,7 +1,8 @@
-"""Extra studies for the final report: sensitivity, ablations, k for the k-NN, and test slices.
+"""Extra studies for the final report: sensitivity, ablations, k for the k-NN, test slices, and the checks
+added after the midterm feedback (label timing, field timing, calibration).
 
-  python src/experiments.py              everything below (about 70 minutes, almost all of it the k sweep)
-  python src/experiments.py --only knn   one study: lr | hgb | ablation | knn | slices
+  python src/experiments.py              everything below (about 75 minutes, almost all of it the k sweep)
+  python src/experiments.py --only knn   one study: lr | hgb | ablation | knn | slices | labels | fields | calib
 
 Every choice was already made on val (2024) by model.py. These studies only describe how much each choice
 matters; nothing here changes the saved models. Train = 2021-11..2023, scored on val unless stated.
@@ -10,7 +11,10 @@ matters; nothing here changes the saved models. Train = 2021-11..2023, scored on
   ablation  drop one feature group at a time (chosen LR and HGB settings); clustering rates in place of k-NN
   knn       the text k-NN alone for k = 1..50 (same pool and voting rule as text_features.py)
   slices    TEST, frozen saved models: recall within the overall top-5% budget, per subgroup (no tuning)
-Writes reports/experiments/{lr_sweep,hgb_sweep,ablation,knn_k,test_slices}.csv
+  labels    VAL: refit the final grids with training labels as they were known on 2024-01-01
+  fields    VAL+TEST, frozen models: blank CNA CVSS/CWE values that the change history shows came late
+  calib     class weights vs probability scale (val); frozen models recalibrated on val, judged on test
+Writes reports/experiments/{lr_sweep,hgb_sweep,ablation,knn_k,test_slices,label_timing,field_timing,calibration}.csv
 """
 import argparse
 import time
@@ -18,13 +22,14 @@ import time
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.isotonic import IsotonicRegression
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import average_precision_score
+from sklearn.metrics import average_precision_score, brier_score_loss
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from model import (CVSS_METRICS, KNN_COLS, PROCESSED, REPORTS, build_X, bundle_X, fit_hgb, fit_logreg,
-                   load, load_bundle, recall_at)
+from model import (C_GRID, CVSS_METRICS, HGB_GRID, KNN_COLS, PROCESSED, REPORTS, build_X, bundle_X, cna_prior,
+                   fit_hgb, fit_logreg, load, load_bundle, recall_at)
 from text_features import fit_vectorizer, load_splits, normalize
 
 OUT = REPORTS / "experiments"
@@ -88,6 +93,9 @@ def ablation(d, X) -> pd.DataFrame:
         variants[f"without {name}"] = {n: x.drop(columns=cols) for n, x in X.items()}
     only = KNN_COLS + ["says_exploited"]
     variants["only text k-NN + says_exploited"] = {n: x[only] for n, x in X.items()}
+    text = KNN_COLS + ["says_exploited", "desc_words"]
+    variants["only text (k-NN, says_exploited, desc_words)"] = {n: x[text] for n, x in X.items()}
+    variants["only structured fields (CVSS, CNA, CWE)"] = {n: x.drop(columns=text) for n, x in X.items()}
     variants["cluster rates instead of k-NN"] = {n: x.drop(columns=KNN_COLS).join(rates[n]) for n, x in X.items()}
     variants["k-NN + cluster rates"] = {n: x.join(rates[n]) for n, x in X.items()}
 
@@ -135,13 +143,16 @@ def slices(d) -> pd.DataFrame:
     Xs = bundle_X(df, bundle)
     top_cnas = bundle["vocab"]["source"]
     budget = int(round(0.05 * len(df)))
+    scores = {fam: m.predict_proba(Xs)[:, 1] for fam, m in bundle["models"].items()}
+    scores["ruleA"] = (df.cvss_score.fillna(-1).to_numpy() >= 9).astype(float)   # baselines, same budget
+    scores["knn"] = df.knn_score.to_numpy()
     caught = {}
-    for fam, m in bundle["models"].items():
-        p = m.predict_proba(Xs)[:, 1]
+    for fam, p in scores.items():
         order = np.lexsort((np.random.default_rng(0).random(len(p)), -p))
         flag = np.zeros(len(p), dtype=bool)
         flag[order[:budget]] = True
         caught[fam] = flag
+    train_cnas, train_vendors = set(d["train"].source.dropna()), set(d["train"].vendor.dropna())
     subgroup = {
         "all of 2025":                       np.ones(len(df), dtype=bool),
         "CNA gave a CVSS score":             df.cvss_score.notna().to_numpy(),
@@ -152,6 +163,10 @@ def slices(d) -> pd.DataFrame:
         "description does not say so":       Xs.says_exploited.to_numpy() == 0,
         "has a KEV look-alike (k-NN > 0)":   df.knn_score.to_numpy() > 0,
         "no KEV look-alike (k-NN = 0)":      df.knn_score.to_numpy() == 0,
+        "CNA never seen in train":           ~df.source.isin(train_cnas).to_numpy(),
+        "vendor seen in train":              df.vendor.isin(train_vendors).to_numpy(),
+        "vendor never seen in train":        (df.vendor.notna() & ~df.vendor.isin(train_vendors)).to_numpy(),
+        "no vendor at publication":          df.vendor.isna().to_numpy(),
     }
     q = pd.to_datetime(df.published).dt.quarter.to_numpy()
     for i in range(1, 5):
@@ -168,16 +183,126 @@ def slices(d) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def label_timing(d, X) -> pd.DataFrame:
+    """VAL: refit the final grids with training labels as they were known when the 2024 decisions were made.
+
+    y needs 365 days of KEV history, so a CVE published in late 2023 is only labeled during 2024. Selecting on
+    2024 with final labels uses outcomes nobody had on 2024-01-01. (Test is not affected: the saved models train
+    on CVEs published by 2023-12-31, whose windows all close by 2024-12-30, before the first 2025 CVE.)
+    """
+    tr = d["train"]
+    cut = pd.Timestamp("2024-01-01")
+    kev = pd.to_datetime(tr.kev_date)
+    assert (kev[tr.y == 1] < pd.Timestamp("2025-01-01")).all(), "a training label resolved during the test year"
+    known = tr.y.where(kev < cut, 0)                                    # listed by the cutoff (and within 365 d)
+    closed = (pd.to_datetime(tr.published).dt.normalize() + pd.Timedelta(days=365) <= cut).to_numpy()
+    variants = {"final labels (reported)": (np.ones(len(tr), dtype=bool), tr.y),
+                "labels as known on 2024-01-01": (np.ones(len(tr), dtype=bool), known),
+                "only CVEs whose 365 days ended by 2024-01-01": (closed, tr.y)}
+    rows = []
+    for name, (mask, y) in variants.items():
+        Xtr, ytr = X["train"][mask], y[mask]
+        info = {"variant": name, "train_cves": int(mask.sum()), "train_exploited": int(ytr.sum()),
+                "exploited_labeled_after_cutoff": int(((y == 1) & (kev >= cut))[mask].sum())}
+        rows.append({**info, "model": "cna_prior",
+                     **scores_row(d["val"].y, cna_prior(tr[mask].assign(y=ytr), d["val"]))})
+        for C in C_GRID:
+            rows.append({**info, "model": f"logreg C={C}",
+                         **scores_row(d["val"].y, fit_logreg(Xtr, ytr, C).predict_proba(X["val"])[:, 1])})
+        for g in HGB_GRID:
+            m = fit_hgb(Xtr, ytr, **g)
+            rows.append({**info, "model": f"hgb leaves={g['max_leaf_nodes']} trees={g['max_iter']}",
+                         **scores_row(d["val"].y, m.predict_proba(X["val"])[:, 1])})
+    return pd.DataFrame(rows)
+
+
+def field_timing(d) -> pd.DataFrame:
+    """VAL+TEST, frozen models: score the audited CVEs with only the CNA values they had at publication.
+
+    leakage_check.py marks a CNA CVSS or CWE value as late when the change history shows the CNA adding it more
+    than a day after publication. Every exploited CVE is in that audit but most others are not, so blanking late
+    values makes exploited CVEs look less complete than their neighbors: a pessimistic check.
+    """
+    from leakage_check import paired_change
+    a = pd.read_csv(REPORTS / "leakage_audit.csv")
+    late_cvss, late_cwe = set(a.cve_id[a.late_cvss]), set(a.cve_id[a.late_cwe])
+    bundle = load_bundle()
+    rows = []
+    for split in ("val", "test"):
+        now = d[split]
+        then = now.copy()
+        m_cvss, m_cwe = then.cve_id.isin(late_cvss), then.cve_id.isin(late_cwe)
+        then.loc[m_cvss, ["cvss_score"] + CVSS_METRICS] = np.nan
+        then.loc[m_cwe, "cwe"] = np.nan
+        y = now.y.to_numpy()
+        changed = (m_cvss | m_cwe).to_numpy()
+        for fam, m in bundle["models"].items():
+            before = m.predict_proba(bundle_X(now, bundle))[:, 1]
+            after = m.predict_proba(bundle_X(then, bundle))[:, 1]
+            lo, hi = paired_change(y, before, after)
+            rows.append({"split": split, "model": bundle["names"][fam],
+                         "late_cvss_blanked": int(m_cvss.sum()), "late_cwe_blanked": int(m_cwe.sum()),
+                         "exploited_changed": int((changed & (y == 1)).sum()),
+                         "pr_auc_today": average_precision_score(y, before),
+                         "pr_auc_first_fields": average_precision_score(y, after),
+                         "change_lo": lo, "change_hi": hi,
+                         "R@5%_today": recall_at(y, before, 0.05), "R@5%_first_fields": recall_at(y, after, 0.05)})
+    return pd.DataFrame(rows)
+
+
+def calib_row(split: str, scores: str, y, p) -> dict:
+    """Expected (sum of probabilities) vs observed exploited CVEs: all, riskiest tenth, other nine tenths."""
+    y, p = np.asarray(y), np.asarray(p, dtype=float)
+    order = np.argsort(-p, kind="stable")
+    top, rest = order[: len(p) // 10], order[len(p) // 10:]
+    return {"split": split, "scores": scores, "brier": brier_score_loss(y, p), "pr_auc": average_precision_score(y, p),
+            "mean_p": p.mean(), "base_rate": y.mean(),
+            "expected_all": p.sum(), "observed_all": int(y.sum()),
+            "expected_top10%": p[top].sum(), "observed_top10%": int(y[top].sum()),
+            "expected_rest": p[rest].sum(), "observed_rest": int(y[rest].sum())}
+
+
+def calibration(d, X) -> pd.DataFrame:
+    """(1) VAL: what balanced class weights do to the probability scale. (2) TEST: the frozen models' scores,
+    raw and after Platt / isotonic maps fitted on VAL only (no test label is used to fit anything)."""
+    rows = []
+    for weight in (None, "balanced"):
+        m = make_pipeline(StandardScaler(), LogisticRegression(C=CHOSEN_C, max_iter=5000, class_weight=weight))
+        m.fit(X["train"], d["train"].y)
+        rows.append(calib_row("val", f"logreg C={CHOSEN_C}, class_weight={weight or 'none'}",
+                              d["val"].y, m.predict_proba(X["val"])[:, 1]))
+    rows.append(calib_row("test", "constant: train base rate", d["test"].y,
+                          np.full(len(d["test"]), d["train"].y.mean())))
+    bundle = load_bundle()
+
+    def logit(p):
+        p = np.clip(p, 1e-6, 1 - 1e-6)
+        return np.log(p / (1 - p))[:, None]
+
+    for fam, m in bundle["models"].items():
+        pv = m.predict_proba(bundle_X(d["val"], bundle))[:, 1]
+        pt = m.predict_proba(bundle_X(d["test"], bundle))[:, 1]
+        platt = LogisticRegression(C=1e6, max_iter=1000).fit(logit(pv), d["val"].y)
+        iso = IsotonicRegression(y_min=0, y_max=1, out_of_bounds="clip").fit(pv, d["val"].y)
+        name = bundle["names"][fam]
+        for how, p in (("raw", pt), ("Platt, fit on val", platt.predict_proba(logit(pt))[:, 1]),
+                       ("isotonic, fit on val", iso.predict(pt))):
+            rows.append(calib_row("test", f"{name}: {how}", d["test"].y, p))
+    return pd.DataFrame(rows)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--only", choices=["lr", "hgb", "ablation", "knn", "slices"])
+    parser.add_argument("--only", choices=["lr", "hgb", "ablation", "knn", "slices", "labels", "fields", "calib"])
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     d = load()
     X = build_X(d)
     jobs = {"lr": ("lr_sweep", lambda: lr_sweep(d, X)), "hgb": ("hgb_sweep", lambda: hgb_sweep(d, X)),
             "ablation": ("ablation", lambda: ablation(d, X)), "knn": ("knn_k", knn_k),
-            "slices": ("test_slices", lambda: slices(d))}
+            "slices": ("test_slices", lambda: slices(d)),
+            "labels": ("label_timing", lambda: label_timing(d, X)), "fields": ("field_timing", lambda: field_timing(d)),
+            "calib": ("calibration", lambda: calibration(d, X))}
     for key, (name, job) in jobs.items():
         if args.only and key != args.only:
             continue
